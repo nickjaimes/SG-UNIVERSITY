@@ -5405,7 +5405,7 @@
 
       /* Lesson: [key, faculty, name, url, whatEN, whyEN, whatJP, whyJP] — the key is the fleet
          number (№ 1–107), or, for an unnumbered fleet work, the University's own U-mark
-         ("U1"–"U5"); why null = OS default line;
+         ("U1"–"U6"); why null = OS default line;
          optional trailing fields [extraEN, extraJP] add one more supporting line under the why line */
       var LESSONS = [
         /* Faculty 1 — Safety & the Guardian */
@@ -5590,6 +5590,13 @@
           "二つの法のもとで働きます。検証の法 — 一つの目だけでは不十分 — と、人間の判断の法 — エンジンが提案し、人間が決める。",
           "Blueprint: github.com/nickjaimes/SG-MULTIMODAL-DISCOVERY-ENGINE",
           "設計図：github.com/nickjaimes/SG-MULTIMODAL-DISCOVERY-ENGINE"],
+        ["U6", "f2", "QUENNE OS", "https://nickjaimes.github.io/QUENNE-OS/",
+          "The house's own operating system — a big-print home screen that turns any old iPad into a QUENNE terminal: clock, tsunami watch, Asaka weather, and doors to the whole fleet.",
+          "Born so the whole fleet could live on the founder's 2013 iPad Air — and under the one-OS doctrine, an old iPad given to someone else carries QUENNE OS alone, as that person's single door to the fleet.",
+          "この家専用のオペレーティングシステム——古いiPadをQUENNE端末に変える、大きな文字のホーム画面：時計、津波ウォッチ、朝霞の天気、そして艦隊全体へのドア。",
+          "艦隊全体が創設者の2013年製iPad Airで生きられるように生まれました。そして「一つのOS」の教義のもと、誰かに渡される古いiPadにはQUENNE OSだけが載り、その人の艦隊への唯一の扉となります。",
+          "This work stands unnumbered in the fleet; its lesson carries the University's own mark — U6.",
+          "この作品は艦隊では番号なしです。そのレッスンには、大学自身の印 — U6 が付いています。"],
 
         /* Faculty 3 — Film, Photo & Media */
         [2, "f3", "PROCUT STUDIO", "https://nickjaimes.github.io/SG-IPAD-FLEET/procut-studio/",
@@ -7691,7 +7698,7 @@
                 en: "📚 Open the Book Hall", jp: "📚 ブックホールを開く" }]
             };
           }
-          /* A lesson by its University U-mark (U1–U5) — checked before
+          /* A lesson by its University U-mark (U1–U6) — checked before
              the number lookup, so the digit inside a U-mark is never
              mistaken for a fleet lesson number. */
           var uMatch = raw.match(/(?:^|[^A-Za-z])[Uu]\s*([1-9]\d*)/);
