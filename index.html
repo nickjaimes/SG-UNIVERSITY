@@ -5163,7 +5163,9 @@
           introJp: "家庭と旅先での艦隊。お金、仕事、家族、食、旅。ガーディアンの約束の日常の半分。" }
       ];
 
-      /* Lesson: [number, faculty, name, url, whatEN, whyEN, whatJP, whyJP] — why null = OS default line;
+      /* Lesson: [key, faculty, name, url, whatEN, whyEN, whatJP, whyJP] — the key is the fleet
+         number (№ 1–107), or, for an unnumbered fleet work, the University's own U-mark
+         ("U1"–"U5"); why null = OS default line;
          optional trailing fields [extraEN, extraJP] add one more supporting line under the why line */
       var LESSONS = [
         /* Faculty 1 — Safety & the Guardian */
@@ -5232,27 +5234,27 @@
           "The Guardian's safety mind, wearing wings: every board answers a failure before it happens — and the cabin is designed for a frightened grandmother, not only for pilots. Honestly labelled, like every board on its page: a concept only — testing and certification required before any real flight.",
           "10枚のボードと自らの映画で見せる、二人乗りeVTOL「AERO-DUO（エアロデュオ）」のコンセプト・ショーケース。岩場にも水上にも着陸できる機体、健康状態を常に見守るクイック交換式ローターポッド、自然の力に耐えるボディ、パイロットが応答できなくなれば機体を安定させて着陸まで担う、親しみやすい副操縦士AERO-AI、機体全体を包む緊急パラシュート、360°の障害物検知で安全な着陸地点へ導く誘導、異常なモジュールを切り離して着陸を促すモジュール式バッテリー安全、そして快適さ・入りやすさ・安心のために設計された客室 — 広いドア、つかみ棒、大きなアイコン、多言語の音声案内。AEROフリート家族の最初のプラットフォームです：DUO・RESCUE・CARGO・MED。そして今では、自分で彼女を飛ばせます。遊べるフライトシミュレーターが彼女自身のページに — そしてQUENNE GAMESのゲーム12としても — あります。",
           "ガーディアンの安全の心に、翼が生えたもの。すべてのボードが、故障が起きる前にその答えを用意しています。そして客室はパイロットのためだけではなく、怖がるおばあさんのために設計されています。ページのすべてのボードと同じく正直なラベル付き：あくまでコンセプトであり、実際の飛行の前には試験と認証が必要です。"],
-        [108, "f1", "SAFE WATER RADAR", "https://nickjaimes.github.io/SG-IPAD-FLEET/safe-water-radar/",
+        ["U1", "f1", "SAFE WATER RADAR", "https://nickjaimes.github.io/SG-IPAD-FLEET/safe-water-radar/",
           "It finds safe water sources by fusing many kinds of evidence at once, and answers SAFE / UNSAFE / UNCERTAIN — always with a confidence, never a bare yes or no.",
           "Its demo village is clearly labelled SAMPLE, and the figures on its page are design targets or seed-study claims, labelled as such — the honesty is printed on the page, not hidden.",
           "多くの種類の証拠を一度に融合させて、安全な水源を探します。答えは「SAFE（安全）／ UNSAFE（危険）／ UNCERTAIN（不明）」— 常に確信度とともに。裸の「はい」「いいえ」は決して出しません。",
           "デモの村ははっきりと「SAMPLE（サンプル）」と表示され、ページの数字は設計目標または初期研究の主張であり、そのように表示されています。正直さは隠されず、ページに印刷されています。",
-          "An unnumbered work of the fleet: this lesson's number, № 108, is the University's own.",
-          "艦隊の番号なしの作品です。このレッスンの番号 №108 は、大学自身の番号です。"],
-        [109, "f1", "SAFE WATER FORGE", "https://nickjaimes.github.io/SG-IPAD-FLEET/safe-water-forge/",
+          "This work stands unnumbered in the fleet; its lesson carries the University's own mark — U1.",
+          "この作品は艦隊では番号なしです。そのレッスンには、大学自身の印 — U1 が付いています。"],
+        ["U2", "f1", "SAFE WATER FORGE", "https://nickjaimes.github.io/SG-IPAD-FLEET/safe-water-forge/",
           "The Radar's partner: it purifies water through a four-barrier train — pre-treatment, primary purification, disinfection, and polishing — so one barrier's weakness is covered by the next.",
           "The product examples on its page are other companies' products, tagged EXAMPLE — shown to teach the train, never claimed as its own.",
           "レーダーの相棒です。前処理、一次浄化、消毒、研磨という四つのバリアの列で水を浄化します。一つのバリアの弱さを、次のバリアが補います。",
           "ページの製品例は他社の製品であり、「EXAMPLE（例）」と表示されています。列の仕組みを教えるために示されており、自社のものとは決して主張しません。",
-          "An unnumbered work of the fleet: this lesson's number, № 109, is the University's own.",
-          "艦隊の番号なしの作品です。このレッスンの番号 №109 は、大学自身の番号です。"],
-        [110, "f1", "SG COCOON X-T", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-cocoon-x-t/",
+          "This work stands unnumbered in the fleet; its lesson carries the University's own mark — U2.",
+          "この作品は艦隊では番号なしです。そのレッスンには、大学自身の印 — U2 が付いています。"],
+        ["U3", "f1", "SG COCOON X-T", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-cocoon-x-t/",
           "A one-person life capsule for tsunami and flood — 72-hour endurance, 1 occupant — grown from the founder's long-ago design into a complete project.",
           "Its honest shape: a concept design, not a product. No survival is promised — evacuation always comes first, and the capsule is the last shelter, never the plan.",
           "津波と洪水のための一人用ライフカプセルです。72時間の持続、乗員1名。創設者のはるか昔の設計から、完全なプロジェクトへと育ちました。",
           "正直な姿：これはコンセプトデザインであり、製品ではありません。生存は約束されません。避難が常に第一であり、カプセルは最後の避難場所であって、計画そのものではありません。",
-          "An unnumbered work of the fleet: this lesson's number, № 110, is the University's own.",
-          "艦隊の番号なしの作品です。このレッスンの番号 №110 は、大学自身の番号です。"],
+          "This work stands unnumbered in the fleet; its lesson carries the University's own mark — U3.",
+          "この作品は艦隊では番号なしです。そのレッスンには、大学自身の印 — U3 が付いています。"],
 
         /* Faculty 2 — The OS Fleet */
         [52, "f2", "SG CORE OS", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-core-os/",
@@ -5410,13 +5412,13 @@
           "Presentation is the last step of creation.",
           "スタイルと写真を発表するためのルックブック。",
           "発表は創造の最後の一歩です。"],
-        [112, "f3", "SG WB + ISO METER", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wb-iso-meter/",
+        ["U5", "f3", "SG WB + ISO METER", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wb-iso-meter/",
           "A photographer uploads a photo or clip of an unfamiliar venue — from any camera or iPhone — and the on-device analysis answers white balance (Kelvin, preset, tint), ISO and shutter, a flicker-safe video shutter for Japan's 50 Hz east / 60 Hz west, and the file's EXIF.",
           "Its honest shape: a strong guide, not a lab meter — set what it says, take one test shot, and check.",
           "写真家が、見慣れない会場の写真やクリップをアップロードします — どのカメラでも、iPhoneでも — 端末上の分析が、ホワイトバランス（ケルビン、プリセット、色味）、ISOとシャッター、日本の東50Hz／西60Hzに対応するフリッカーのない動画シャッター、そしてファイルのEXIFを答えます。",
           "正直な姿：これは強力なガイドであり、実験室の測定器ではありません。示された設定を使い、試し撮りを一枚して、確認してください。",
-          "An unnumbered work of the fleet: this lesson's number, № 112, is the University's own.",
-          "艦隊の番号なしの作品です。このレッスンの番号 №112 は、大学自身の番号です。"],
+          "This work stands unnumbered in the fleet; its lesson carries the University's own mark — U5.",
+          "この作品は艦隊では番号なしです。そのレッスンには、大学自身の印 — U5 が付いています。"],
 
         /* Faculty 4 — Robotics & Physical AI */
         [6, "f4", "Nick's GitHub Universe", "https://nickjaimes.github.io/SG-IPAD-FLEET/nick-s-github-universe/",
@@ -5677,13 +5679,13 @@
           "Born on December 10, 2026, from a game the founder showed the crew — now it stands in the fleet's own game hall.",
           "私たち自身のパズル。数字の順に訪れ、すべてのマスを埋める一本の金色の道を描きます。9つの盤面 — やさしい5×5、クラシック6×6、マスター7×7 — すべてのパズルは本物の解法から作られているので、必ず最後まで解けます。ヒントと元に戻す機能付き。英語と日本語で。",
           "2026年12月10日、創設者がクルーに見せたゲームから生まれました。今や艦隊自身のゲームホールに立っています。"],
-        [111, "f7", "SG WIFI SPEED", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wifi-speed/",
+        ["U4", "f7", "SG WIFI SPEED", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wifi-speed/",
           "The honest Wi-Fi toolkit: a true speed test, a best-spot finder, a DNS race, a slow-down doctor, and history kept on the device itself.",
           "Its honesty line: no app can beat the router or the plan — it finds the real seconds hiding in the setup, and shows them plainly.",
           "正直なWi-Fiツールキットです。本物の速度テスト、最適スポット探し、DNSレース、遅さの診断医、そして端末自身に残る履歴。",
           "その正直な一文：どのアプリもルーターや契約プランには勝てません。このツールは、設定の中に隠れた本物の秒数を見つけ、はっきりと示します。",
-          "An unnumbered work of the fleet: this lesson's number, № 111, is the University's own.",
-          "艦隊の番号なしの作品です。このレッスンの番号 №111 は、大学自身の番号です。"]
+          "This work stands unnumbered in the fleet; its lesson carries the University's own mark — U4.",
+          "この作品は艦隊では番号なしです。そのレッスンには、大学自身の印 — U4 が付いています。"]
       ];
 
       /* GitHub exhibits: [faculty, name, url, whatEN, whyEN, whatJP, whyJP] */
@@ -5774,10 +5776,67 @@
          crest places the drawn emblem stands in its stead. */
       function plainName(s) { return s.replace(/^[^\p{L}\p{N}]+/u, ""); }
 
+      /* ---------- Lesson keys: fleet numbers and the University's U-marks ---------- */
+      /* Lessons № 1–107 carry their fleet number as the key. The five lessons
+         for unnumbered fleet works carry the University's own U-mark instead
+         ("U1"–"U5"), so the University's keys never share the fleet's
+         numbering line — the fleet's next app number stays free for the
+         fleet itself. U-marked lessons sort after the numbered ones, in U
+         order, so they stand where their old keys stood in each faculty
+         and at the head of the New This Week shelf. */
+      function lessonIsU(key) { return typeof key === "string" && /^U\d+$/.test(key); }
+      function lessonBadge(key) { return lessonIsU(key) ? key : "№ " + key; }
+      function lessonBadgeJp(key) { return lessonIsU(key) ? key : "№" + key; }
+      function lessonSortValue(key) { return lessonIsU(key) ? 1000 + parseInt(key.slice(1), 10) : key; }
+
+      /* ---------- Progress migration: old numeric keys 108–112 become U-marks ---------- */
+      /* One-time and idempotent, run at startup BEFORE any progress is read
+         or rendered. Stored ticks keyed "108"–"112" move to "U1"–"U5"; if
+         both an old key and its U-key are stored, the tick survives (the
+         merge never overwrites a tick with an untick), and the old numeric
+         keys are removed from storage so nothing is double-counted. */
+      var LESSON_KEY_MIGRATION = { "108": "U1", "109": "U2", "110": "U3", "111": "U4", "112": "U5" };
+      function migrateProgressKeys() {
+        try {
+          var raw = localStorage.getItem(STORE_KEY);
+          if (!raw) { return; }
+          var data = JSON.parse(raw);
+          if (!data) { return; }
+          var changed = false;
+          function mapKey(entry) {
+            var key = String(entry);
+            return Object.prototype.hasOwnProperty.call(LESSON_KEY_MIGRATION, key) ? LESSON_KEY_MIGRATION[key] : key;
+          }
+          function storeValue(key) {
+            if (lessonIsU(key)) { return key; }
+            var num = parseInt(key, 10);
+            return isNaN(num) ? key : num;
+          }
+          if (Array.isArray(data.learned)) {
+            var seen = {}, out = [];
+            data.learned.forEach(function (entry) {
+              var mapped = mapKey(entry);
+              if (mapped !== String(entry)) { changed = true; }
+              if (!seen[mapped]) { seen[mapped] = true; out.push(storeValue(mapped)); }
+            });
+            if (changed) { data.learned = out; }
+          } else if (data.learned && typeof data.learned === "object") {
+            var obj = {};
+            Object.keys(data.learned).forEach(function (k) {
+              var mapped = mapKey(k);
+              if (mapped !== k) { changed = true; }
+              obj[mapped] = obj[mapped] || data.learned[k];
+            });
+            if (changed) { data.learned = obj; }
+          } else { return; }
+          if (changed) { localStorage.setItem(STORE_KEY, JSON.stringify(data)); }
+        } catch (e) { /* storage unavailable — nothing to migrate */ }
+      }
+
       function saveProgress() {
         try {
           localStorage.setItem(STORE_KEY, JSON.stringify({
-            learned: Object.keys(learned).map(function (k) { return parseInt(k, 10); }),
+            learned: Object.keys(learned).map(function (k) { return lessonIsU(k) ? k : parseInt(k, 10); }),
             founding: foundingRead,
             name: studentName,
             student: enrollment
@@ -6225,9 +6284,9 @@
         var what = lang === "jp" ? L[6] : L[4];
         var why = lang === "jp" ? (L[7] == null ? OS_WHY_JP : L[7]) : (L[5] == null ? OS_WHY_EN : L[5]);
         var card = el("article", "card" + (learned[n] ? " learned" : ""));
-        card.setAttribute("data-search", ("№ " + n + " " + name + " " + L[4] + " " + (L[5] == null ? OS_WHY_EN : L[5]) + " " + L[6] + " " + (L[7] == null ? OS_WHY_JP : L[7]) + " " + (L[8] || "") + " " + (L[9] || "")).toLowerCase());
+        card.setAttribute("data-search", (lessonBadge(n) + " " + name + " " + L[4] + " " + (L[5] == null ? OS_WHY_EN : L[5]) + " " + L[6] + " " + (L[7] == null ? OS_WHY_JP : L[7]) + " " + (L[8] || "") + " " + (L[9] || "")).toLowerCase());
         var top = el("div", "card-top");
-        top.appendChild(el("span", "badge", "№ " + n));
+        top.appendChild(el("span", "badge", lessonBadge(n)));
         card.appendChild(top);
         card.appendChild(el("h3", "card-name", name));
         card.appendChild(el("p", "what", what));
@@ -6242,8 +6301,8 @@
         actions.appendChild(enter);
         if (lessonSynth) {
           var speechText = lang === "jp"
-            ? "レッスン" + n + "番。" + name + "。" + what + " " + why + (extra ? " " + extra : "")
-            : "Lesson number " + n + ". " + name + ". " + what + " " + why + (extra ? " " + extra : "");
+            ? (lessonIsU(n) ? "レッスン" + n + "。" : "レッスン" + n + "番。") + name + "。" + what + " " + why + (extra ? " " + extra : "")
+            : (lessonIsU(n) ? "Lesson mark " + n + ". " : "Lesson number " + n + ". ") + name + ". " + what + " " + why + (extra ? " " + extra : "");
           var listen = makeListenButton(speechText);
           listen.setAttribute("aria-label", (lang === "jp" ? "🔊 聞く" : "🔊 Listen") + " — " + name);
           actions.appendChild(listen);
@@ -6300,7 +6359,9 @@
       }
 
       /* ---------- New This Week shelf: generated from the register ---------- */
-      /* The shelf shows the three highest-numbered lessons in LESSONS,
+      /* The shelf shows the three newest lessons in LESSONS — the highest
+         fleet numbers, with the U-marked lessons (the newest of all) first
+         in U order —
          built at render time from the register itself — it refreshes
          itself with every future lesson and can never go stale. */
       var SHELF_JEWELS = ["jb-teal", "jb-blue", "jb-violet"];
@@ -6308,14 +6369,14 @@
         var host = document.getElementById("new-shelf-list");
         if (!host) { return; }
         host.innerHTML = "";
-        var top = LESSONS.slice().sort(function (a, b) { return b[0] - a[0]; }).slice(0, 3);
+        var top = LESSONS.slice().sort(function (a, b) { return lessonSortValue(b[0]) - lessonSortValue(a[0]); }).slice(0, 3);
         top.forEach(function (L, i) {
           var a = el("a", "shelf-btn jewel-btn " + SHELF_JEWELS[i % SHELF_JEWELS.length]);
           a.href = L[3];
           a.target = "_blank";
           a.rel = "noopener";
-          a.appendChild(el("span", "en", "№ " + L[0] + " — " + L[2]));
-          a.appendChild(el("span", "jp", "№" + L[0] + " — " + L[2]));
+          a.appendChild(el("span", "en", lessonBadge(L[0]) + " — " + L[2]));
+          a.appendChild(el("span", "jp", lessonBadgeJp(L[0]) + " — " + L[2]));
           host.appendChild(a);
         });
       }
@@ -6336,7 +6397,7 @@
         var F = null;
         FACULTIES.forEach(function (X) { if (X.id === L[1]) { F = X; } });
         var top = el("div", "tc-top");
-        top.appendChild(el("span", "badge", "№ " + L[0]));
+        top.appendChild(el("span", "badge", lessonBadge(L[0])));
         host.appendChild(top);
         host.appendChild(el("h3", "tc-title", L[2]));
         if (F) {
@@ -6356,8 +6417,8 @@
           var tcWhy = lang === "jp" ? (L[7] == null ? OS_WHY_JP : L[7]) : (L[5] == null ? OS_WHY_EN : L[5]);
           var tcExtra = lang === "jp" ? L[9] : L[8];
           var tcText = lang === "jp"
-            ? "今日の授業。レッスン" + L[0] + "番。" + L[2] + "。" + (lang === "jp" ? L[6] : L[4]) + " " + tcWhy + (tcExtra ? " " + tcExtra : "")
-            : "Today's Class. Lesson number " + L[0] + ". " + L[2] + ". " + L[4] + " " + tcWhy + (tcExtra ? " " + tcExtra : "");
+            ? "今日の授業。" + (lessonIsU(L[0]) ? "レッスン" + L[0] + "。" : "レッスン" + L[0] + "番。") + L[2] + "。" + (lang === "jp" ? L[6] : L[4]) + " " + tcWhy + (tcExtra ? " " + tcExtra : "")
+            : "Today's Class. " + (lessonIsU(L[0]) ? "Lesson mark " + L[0] + ". " : "Lesson number " + L[0] + ". ") + L[2] + ". " + L[4] + " " + tcWhy + (tcExtra ? " " + tcExtra : "");
           var tcListen = makeListenButton(tcText);
           tcListen.setAttribute("aria-label", (lang === "jp" ? "🔊 聞く" : "🔊 Listen") + " — " + L[2]);
           actions.appendChild(tcListen);
@@ -6405,7 +6466,7 @@
           body.appendChild(el("p", "faculty-count", lang === "jp" ? "この学部のレッスン：" + facultyLessonCount + "件" : "Lessons in this faculty: " + facultyLessonCount));
           var grid = el("div", "grid");
           LESSONS.filter(function (L) { return L[1] === F.id; })
-            .sort(function (a, b) { return a[0] - b[0]; })
+            .sort(function (a, b) { return lessonSortValue(a[0]) - lessonSortValue(b[0]); })
             .forEach(function (L) { grid.appendChild(lessonCard(L)); });
           if (F.id === "f4") {
             GITHUB_EXHIBITS.forEach(function (G) { grid.appendChild(githubCard(G)); });
@@ -6619,6 +6680,7 @@
         if (ev.key === "Escape" && !document.getElementById("cert-overlay").hidden) { closeCertificate(); }
       });
 
+      migrateProgressKeys();
       loadProgress();
       render();
     </script>
@@ -6652,7 +6714,7 @@
         LESSONS.forEach(function (L) {
           KB.push({ kind: "lesson", n: L[0], fid: L[1], name: L[2], url: L[3],
             whatEn: L[4], whatJp: L[6],
-            descEn: L[4] + " " + (L[5] || ""), descJp: L[6] + " " + (L[7] || "") });
+            descEn: L[4] + " " + (L[5] || "") + " " + (L[8] || ""), descJp: L[6] + " " + (L[7] || "") + " " + (L[9] || "") });
         });
         GITHUB_EXHIBITS.forEach(function (G) {
           KB.push({ kind: "github", n: null, fid: G[0], name: G[1], url: G[2],
@@ -6864,8 +6926,8 @@
           var F = facultyById(E.fid);
           var en, jp, doors = [];
           if (E.kind === "lesson") {
-            en = "№ " + E.n + " — " + E.name + (F ? " lives in the " + facNameEn(F) + " faculty. " : ". ") + E.whatEn;
-            jp = "№" + E.n + " — " + E.name + (F ? "は「" + plainName(F.titleJp) + "」学部にあります。" : "。") + (E.whatJp || "");
+            en = lessonBadge(E.n) + " — " + E.name + (F ? " lives in the " + facNameEn(F) + " faculty. " : ". ") + E.whatEn;
+            jp = lessonBadgeJp(E.n) + " — " + E.name + (F ? "は「" + plainName(F.titleJp) + "」学部にあります。" : "。") + (E.whatJp || "");
             doors.push({ kind: "link", url: E.url,
               en: "Enter " + E.name + " →", jp: E.name + "へ入る →" });
           } else if (E.kind === "github") {
@@ -6958,8 +7020,8 @@
             var L = todaysLesson();
             var F = facultyById(L[1]);
             return {
-              en: "Today's Class is № " + L[0] + " — " + L[2] + (F ? ", from the " + facNameEn(F) + " faculty. " : ". ") + L[4],
-              jp: "今日の授業は №" + L[0] + " — " + L[2] + (F ? "（「" + plainName(F.titleJp) + "」学部）です。" : "です。") + L[6],
+              en: "Today's Class is " + lessonBadge(L[0]) + " — " + L[2] + (F ? ", from the " + facNameEn(F) + " faculty. " : ". ") + L[4],
+              jp: "今日の授業は " + lessonBadgeJp(L[0]) + " — " + L[2] + (F ? "（「" + plainName(F.titleJp) + "」学部）です。" : "です。") + L[6],
               doors: [{ kind: "link", url: L[3],
                 en: "Enter Today's Class — " + L[2] + " →", jp: "今日の授業へ入る — " + L[2] + " →" }]
             };
@@ -7004,6 +7066,16 @@
               doors: [{ kind: "open", controls: "books-body",
                 en: "📚 Open the Book Hall", jp: "📚 ブックホールを開く" }]
             };
+          }
+          /* A lesson by its University U-mark (U1–U5) — checked before
+             the number lookup, so the digit inside a U-mark is never
+             mistaken for a fleet lesson number. */
+          var uMatch = raw.match(/(?:^|[^A-Za-z])[Uu]\s*([1-9]\d*)/);
+          if (uMatch) {
+            var uWant = "U" + uMatch[1];
+            var byU = null;
+            KB.forEach(function (E) { if (E.n === uWant) { byU = E; } });
+            if (byU) { return lessonAnswer(byU); }
           }
           /* A lesson by its number */
           var numMatch = raw.match(/\d+/);
