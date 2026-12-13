@@ -2734,8 +2734,8 @@
       </div>
       <div class="progress-wrap">
         <div class="progress-count" aria-live="polite">
-          <span class="en">Lessons learned: <b id="count-en">0</b> of 98</span>
-          <span class="jp">学習済みレッスン：98件中 <b id="count-jp">0</b>件</span>
+          <span class="en">Lessons learned: <b id="count-en">0</b> of <span class="js-lesson-total"></span></span>
+          <span class="jp">学習済みレッスン：<span class="js-lesson-total"></span>件中 <b id="count-jp">0</b>件</span>
         </div>
         <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
         <p class="honest-note">
@@ -2803,11 +2803,7 @@
 
         <section class="new-shelf" aria-labelledby="new-shelf-title">
           <h2 id="new-shelf-title"><span class="en">✨ New This Week</span><span class="jp">✨ 今週の新着</span></h2>
-          <div class="shelf-list">
-            <a class="shelf-btn jewel-btn jb-teal" href="https://nickjaimes.github.io/SG-IPAD-FLEET/aero-duo/" target="_blank" rel="noopener"><span class="en">№ 100 — AERO-DUO</span><span class="jp">№100 — AERO-DUO（エアロデュオ）</span></a>
-            <a class="shelf-btn jewel-btn jb-blue" href="https://nickjaimes.github.io/SG-IPAD-FLEET/safeway-guardian-rescue-system/" target="_blank" rel="noopener"><span class="en">№ 99 — SAFEWAY GUARDIAN — THE RESCUE SYSTEM</span><span class="jp">№99 — SAFEWAY GUARDIAN — レスキュー・システム</span></a>
-            <a class="shelf-btn jewel-btn jb-violet" href="https://nickjaimes.github.io/SG-IPAD-FLEET/sg-golden-path/" target="_blank" rel="noopener"><span class="en">№ 98 — SG GOLDEN PATH</span><span class="jp">№98 — SG ゴールデンパス</span></a>
-          </div>
+          <div class="shelf-list" id="new-shelf-list"></div>
           <p class="panel-line"><span class="en">The University grows — new lessons land here first.</span><span class="jp">大学は成長中 — 新しいレッスンはまずここに届きます。</span></p>
         </section>
       </div>
@@ -4078,7 +4074,7 @@
               <div class="map-to">
                 <span class="map-label"><span class="en">REAL TODAY</span><span class="jp">今日の現実</span></span>
                 <strong><span class="en">This SG WEB APP UNIVERSITY — you are standing in it</span><span class="jp">このSGウェブアプリ大学 — あなたは今、その中に立っています</span></strong>
-                <span class="detail"><span class="en">The poster's first working edition: a public learning hall of 98 lessons, free, in English and Japanese.</span><span class="jp">ポスターの最初の実働版。98のレッスンを持つ公開学習ホール。無料で、英語と日本語で。</span></span>
+                <span class="detail"><span class="en">The poster's first working edition: a public learning hall of <span class="js-lesson-total"></span> lessons, free, in English and Japanese.</span><span class="jp">ポスターの最初の実働版。<span class="js-lesson-total"></span>のレッスンを持つ公開学習ホール。無料で、英語と日本語で。</span></span>
               </div>
             </div>
             <div class="map-row">
@@ -4997,7 +4993,7 @@
       <section class="closing is-closed" aria-labelledby="closing-title">
         <h2 id="closing-title">
           <button type="button" class="section-toggle center" data-static-toggle aria-expanded="false" aria-controls="closing-body">
-            <span class="toggle-label"><span class="en">🎓 You are standing in lesson № 90</span><span class="jp">🎓 あなたは今、レッスン№90の中に立っています</span></span>
+            <span class="toggle-label"><span class="en">🎓 You are standing in lesson № 80</span><span class="jp">🎓 あなたは今、レッスン№80の中に立っています</span></span>
             <span class="toggle-icon" aria-hidden="true">▸</span>
           </button>
         </h2>
@@ -5346,6 +5342,16 @@
           "The founder learned by building; this passes the ladder down.",
           "プログラミングを一歩ずつ学ぶ。",
           "創設者は作りながら学びました。その梯子を次へ渡します。"],
+        [102, "f5", "SGPL APP-BUILDER", "https://nickjaimes.github.io/SG-IPAD-FLEET/sgpl-app-builder/",
+          "The builder for SG PROGRAM LANGUAGE — the founder's own programming language, created December 9, 2026: CAPITAL LETTERS, plain words, one clear order per line. Type a program, tap RUN, and it becomes a working app — six examples to learn from, a plain-words checker, step-by-step running, and a DOWNLOAD APP button.",
+          "Five stars from the founder, shared live on December 12, 2026 — the founder's own language, given a builder anyone can use.",
+          "SG PROGRAM LANGUAGEのためのビルダー。創設者自身のプログラミング言語（2026年12月9日誕生）です。大文字、平易な言葉、一行に一つの明確な命令。プログラムを書いてRUNを押せば、動くアプリになります。学べる6つの例、平易な言葉のチェッカー、一歩ずつの実行、そしてDOWNLOAD APPボタン付きです。",
+          "創設者から五つ星。2026年12月12日に公開されました。創設者自身の言語に、誰でも使えるビルダーが生まれました。"],
+        [103, "f5", "SG MULTIMODAL APP-BUILDER", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-multimodal-app-builder/",
+          "Words, photos, film and voice, fused live into a working app: write it, show it, film it or say it, and the builder weaves them into one app. Three dresses (DQ, Navy & Gold, Clean Light), a DOWNLOAD APP button, and a one-language English / 日本語 switch.",
+          "Five stars from the founder, shared live on December 12, 2026 — the multimodal twin of the SGPL App-Builder: every way a person can express an idea, welcomed at one desk.",
+          "言葉、写真、映画、声を、その場で一つの動くアプリに融合させるビルダー。書く、見せる、撮る、話す — どの方法でも、アプリに織り上げます。3つのドレス（DQ／ネイビー＆ゴールド／クリーンライト）、DOWNLOAD APPボタン、そして英語／日本語のワンタッチ切り替え付きです。",
+          "創設者から五つ星。2026年12月12日に公開されました。SGPL App-Builderのマルチモーダルの双子です。人がアイデアを伝えるすべての方法を、一つのデスクで迎えます。"],
         [21, "f5", "SG KNOWLEDGE ATLAS", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-encyclopedia/",
           "An atlas of knowledge — an encyclopedia in the SG family.",
           "Curiosity discovers unimaginable possibilities.",
@@ -5781,7 +5787,7 @@
             list.appendChild(row);
           });
         }
-        /* The Grand Diploma appears when all 98 lessons are ticked */
+        /* The Grand Diploma appears when every lesson in the register is ticked */
         var grand = document.getElementById("grand-slot");
         if (grand) {
           grand.innerHTML = "";
@@ -5839,7 +5845,7 @@
         text.appendChild(num);
         text.appendChild(el("p", "id-meta", (lang === "jp" ? "入学日：" : "Enrolled: ") + enrollDateText(enrollment.date)));
         var count = Object.keys(learned).length;
-        text.appendChild(el("p", "id-meta", lang === "jp" ? "学習済みレッスン：98件中 " + count + "件" : "Lessons learned: " + count + " of 98"));
+        text.appendChild(el("p", "id-meta", lang === "jp" ? "学習済みレッスン：" + LESSONS.length + "件中 " + count + "件" : "Lessons learned: " + count + " of " + LESSONS.length));
         main.appendChild(text);
         var seal = el("div", "id-seal");
         seal.setAttribute("aria-hidden", "true");
@@ -5927,8 +5933,8 @@
         var fac = document.getElementById("cert-faculty");
         cert.classList.toggle("grand", kind === "grand");
         if (kind === "grand") {
-          title.textContent = lang === "jp" ? "総合修了証 — 全98レッスン修了" : "Grand Diploma — All 98 Lessons Complete";
-          fac.textContent = lang === "jp" ? "全学部 — 98のレッスンすべてを修了" : "Every Faculty — All 98 Lessons Complete";
+          title.textContent = lang === "jp" ? "総合修了証 — 全" + LESSONS.length + "レッスン修了" : "Grand Diploma — All " + LESSONS.length + " Lessons Complete";
+          fac.textContent = lang === "jp" ? "全学部 — " + LESSONS.length + "のレッスンすべてを修了" : "Every Faculty — All " + LESSONS.length + " Lessons Complete";
         } else if (kind === "founding") {
           title.textContent = lang === "jp" ? "修了証" : "Certificate of Completion";
           fac.textContent = lang === "jp" ? "創設コース — QUENNEメソッド" : "The Founding Course — The QUENNE Method";
@@ -5966,7 +5972,12 @@
         var count = Object.keys(learned).length;
         document.getElementById("count-en").textContent = count;
         document.getElementById("count-jp").textContent = count;
-        document.getElementById("progress-fill").style.width = (count / 98 * 100) + "%";
+        /* The printed lesson total counts itself from the register, so
+           it always equals the number of lessons actually in LESSONS. */
+        Array.prototype.forEach.call(document.querySelectorAll(".js-lesson-total"), function (s) {
+          s.textContent = LESSONS.length;
+        });
+        document.getElementById("progress-fill").style.width = (count / LESSONS.length * 100) + "%";
         refreshDiplomas();
         /* The Student ID shows the same live count, so it stays alive */
         if (enrollment && !enrollEditing) { buildIdCard(); }
@@ -6190,6 +6201,27 @@
         return card;
       }
 
+      /* ---------- New This Week shelf: generated from the register ---------- */
+      /* The shelf shows the three highest-numbered lessons in LESSONS,
+         built at render time from the register itself — it refreshes
+         itself with every future lesson and can never go stale. */
+      var SHELF_JEWELS = ["jb-teal", "jb-blue", "jb-violet"];
+      function renderNewShelf() {
+        var host = document.getElementById("new-shelf-list");
+        if (!host) { return; }
+        host.innerHTML = "";
+        var top = LESSONS.slice().sort(function (a, b) { return b[0] - a[0]; }).slice(0, 3);
+        top.forEach(function (L, i) {
+          var a = el("a", "shelf-btn jewel-btn " + SHELF_JEWELS[i % SHELF_JEWELS.length]);
+          a.href = L[3];
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.appendChild(el("span", "en", "№ " + L[0] + " — " + L[2]));
+          a.appendChild(el("span", "jp", "№" + L[0] + " — " + L[2]));
+          host.appendChild(a);
+        });
+      }
+
       /* ---------- Upgrade 5: Today's Class ---------- */
       /* One lesson is lifted to the front each day. The pick is seeded
          by the visitor's local calendar date, so the same lesson stands
@@ -6294,6 +6326,7 @@
         renderNav();
         updateCounter();
         refreshEnrollmentUI();
+        renderNewShelf();
         renderTodaysClass();
         applySearch();
       }
