@@ -1599,6 +1599,19 @@
 
       .cert-hint { margin: 0.9rem 0 0; text-align: center; font-size: 1rem; color: var(--muted); }
 
+      .cert-notice {
+        margin-top: 1rem;
+        padding: 0.9rem 1.1rem;
+        background: var(--navy);
+        border: 2px solid var(--gold);
+        border-radius: 10px;
+        color: #ffffff;
+        font-size: 1.05rem;
+        line-height: 1.55;
+        text-align: left;
+      }
+      .cert-notice strong { color: var(--gold); font-weight: 800; }
+
       /* Printing while the certificate is open shows the certificate only;
          with it closed, the page prints as it stands. */
       @media print {
@@ -1615,7 +1628,7 @@
         }
         body.cert-open .cert-window { max-width: none; }
         body.cert-open .cert { box-shadow: none; }
-        body.cert-open .cert-actions, body.cert-open .cert-hint { display: none !important; }
+        body.cert-open .cert-actions, body.cert-open .cert-hint, body.cert-open .cert-notice { display: none !important; }
       }
 
       /* ---------- Enrollment Desk & the Student ID card ---------- */
@@ -5388,6 +5401,10 @@
         <p class="cert-hint">
           <span class="en">Tap “Print / Save Diploma” above to keep this diploma — your browser's print window opens, and only the certificate prints; there you can also save it as a file.</span>
           <span class="jp">この修了証を残すには、上の「修了証を印刷 / 保存」を押してください — ブラウザの印刷画面が開き、印刷されるのは修了証だけです。そこでファイルとして保存もできます。</span>
+        </p>
+        <p class="cert-notice">
+          <span class="en">📢 <strong>A SHORT NOTICE ABOUT YOUR DIPLOMA</strong> — The Print / Save button works in a regular browser. If you are viewing this University inside an app and the button does not answer, please open this page in your browser (Safari or Chrome) and print your diploma from there — it will print clean.</span>
+          <span class="jp">📢 <strong>修了証についてのお知らせ</strong> — 「印刷 / 保存」ボタンは、通常のブラウザで使えます。アプリの中でこの大学を見ていて、ボタンが反応しないときは、このページをブラウザ（Safari または Chrome）で開いて、そこから修了証を印刷してください — きれいに印刷できます。</span>
         </p>
       </div>
     </div>
