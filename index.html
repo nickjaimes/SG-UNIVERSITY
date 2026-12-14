@@ -5948,6 +5948,11 @@
           "The founder's order of December 14, 2026, in his own words: 'Id been Creating MY PERSONAL BUDDY, give emotional advices, introduce what app to use, guide in various aspects etc' — and his ruling the same day: it works by both text and voice — big text always, and a SPEAK button that reads the guidance aloud. The third of his MY companion series, after MY TUTOR (No. 108) and MY TOUR GUIDE (No. 109): where the Tutor teaches and the Guide shows the way, the Buddy stands beside you — 'A friend in your pocket — for every feeling, and every door.'",
           "今の気持ちを伝えるだけ——MY PERSONAL BUDDYは、人生の天気の本から温かくやさしい言葉で答え、望めば読み上げ、必要なことに合った艦隊のアプリを、扉を開いて紹介します。セラピストではなく、寄り添う仲間。あなたの気持ちは端末の外に出ません。無料、登録不要。",
           "2026年12月14日の創設者の言葉そのまま：『MY PERSONAL BUDDYを作ってきた。気持ちへのアドバイスをし、どのアプリを使うか紹介し、いろいろな面で導く』——そして同じ日の裁定：文字と声の両方で働く——いつも大きな文字で、そしてガイダンスを読み上げるSPEAKボタンで。MY TUTOR（No. 108）、MY TOUR GUIDE（No. 109）に続く、彼のMYコンパニオンシリーズの三作目。チューターが教え、ガイドが道を示すところで、バディはあなたのそばに立ちます——『ポケットの中の友達——どんな気持ちにも、どんな扉にも。』"],
+        [111, "f7", "SG BIBLE", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-bible/",
+          "A Bible companion that stands open for every reader — a verse for today, verses for every feeling (the storm verses first), a prayer book for the day's hours and the far-from-home heart, the great stories told plain, reading plans, and your own saved verses. English scripture word for word from the King James Version, Tagalog from Ang Dating Biblia (1905), Japanese in plain words, and every page can be read aloud. Free, on your device, no sign-up.",
+          "On December 14, 2026, the founder asked for the crew's opinion on creating SG BIBLE, chose the name SG BIBLE himself, and approved the features as built: a verse for today, verses for every feeling with the storm verses first, a prayer book — including a prayer for workers far from home — the great stories told plain, reading plans, saved verses, a SPEAK button on every page, and scripture only from public-domain texts — the King James Version, Ang Dating Biblia (1905), and Japanese in the app's own plain words, labelled as such. Its motto stands on its door: 'The Word in your pocket — for every day, and every storm.'",
+          "すべての読者のために開かれた聖書のコンパニオン。今日のみことば、あらゆる気持ちに寄り添うみことば（嵐のみことばを最初に）、一日の時間と故郷を遠く離れた心のための祈りの本、やさしい言葉で語られる偉大な物語、読書プラン、そしてあなた自身が保存したみことば。英語の聖書は欽定訳（King James Version）から一言一句そのままに、タガログ語はAng Dating Biblia（1905年）から、日本語はやさしい言葉で。そしてすべてのページを読み上げることができます。無料、端末の中だけ、登録不要。",
+          "2026年12月14日、創設者はSG BIBLEを作ることについてクルーの意見を聞き、SG BIBLEという名前を自ら選び、作られた通りの機能を承認しました。今日のみことば、嵐のみことばを最初にあらゆる気持ちに寄り添うみことば、祈りの本（故郷を遠く離れて働く人のための祈りを含む）、やさしい言葉で語られる偉大な物語、読書プラン、保存したみことば、すべてのページにあるSPEAKボタン、そしてパブリックドメインのテキストだけからの聖書——欽定訳（King James Version）、Ang Dating Biblia（1905年）、そしてアプリ自身のやさしい言葉で、その旨を表示した日本語。その扉にはモットーが立ちます：『ポケットの中のみことば——毎日のために、そして嵐のために。』"],
         ["U4", "f7", "SG WIFI SPEED", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wifi-speed/",
           "The honest Wi-Fi toolkit: a true speed test, a best-spot finder, a DNS race, a slow-down doctor, and history kept on the device itself.",
           "Its honesty line: no app can beat the router or the plan — it finds the real seconds hiding in the setup, and shows them plainly.",
@@ -6068,7 +6073,7 @@
          key "108" has its own one-time pass in migrateLegacy108 below:
          the fleet has claimed № 108 itself (MY TUTOR), but a tick stored
          under 108 before that seating still belongs to U1. */
-      var LESSON_KEY_MIGRATION = { "111": "U4", "112": "U5" };
+      var LESSON_KEY_MIGRATION = { "112": "U5" };
       function migrateProgressKeys() {
         try {
           var raw = localStorage.getItem(STORE_KEY);
@@ -6181,6 +6186,45 @@
             }
           }
           localStorage.setItem(LEGACY_109110_FLAG, "1");
+        } catch (e) { /* storage unavailable — nothing to migrate */ }
+      }
+
+
+      /* ---------- The legacy "111": one-time pass, under its own flag ---------- */
+      /* Before the U-marks, key 111 belonged to U4 (SG WIFI SPEED); the fleet
+         has now claimed No. 111 itself (SG BIBLE). A tick stored under 111
+         before this seating is U4's, so on the first visit to this build —
+         and only there, under a one-time flag — a stored 111 moves home to
+         U4. The flag is set on that first visit whether or not any tick was
+         stored, so every 111 ticked from then on is SG BIBLE's own. Runs at
+         startup, before migrateProgressKeys and any progress read. */
+      var LEGACY_111_FLAG = STORE_KEY + "-legacy-111-done";
+      function migrateLegacy111() {
+        try {
+          if (localStorage.getItem(LEGACY_111_FLAG)) { return; }
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) {
+            var data = JSON.parse(raw);
+            var map = { "111": "U4" };
+            if (data && Array.isArray(data.learned)) {
+              var seen = {}, out = [];
+              data.learned.forEach(function (n) {
+                var k = map[String(n)] || n;
+                if (!seen[String(k)]) { seen[String(k)] = true; out.push(k); }
+              });
+              data.learned = out;
+              localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            } else if (data && data.learned && typeof data.learned === "object") {
+              Object.keys(map).forEach(function (oldK) {
+                if (Object.prototype.hasOwnProperty.call(data.learned, oldK)) {
+                  data.learned[map[oldK]] = data.learned[map[oldK]] || data.learned[oldK];
+                  delete data.learned[oldK];
+                }
+              });
+              localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            }
+          }
+          localStorage.setItem(LEGACY_111_FLAG, "1");
         } catch (e) { /* storage unavailable — nothing to migrate */ }
       }
 
@@ -7040,6 +7084,7 @@
 
       migrateLegacy108();
       migrateLegacy109110();
+      migrateLegacy111();
       migrateProgressKeys();
       loadProgress();
       render();
