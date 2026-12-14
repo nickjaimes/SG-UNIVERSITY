@@ -5943,6 +5943,11 @@
           "The founder's order of December 14, 2026, in his own words: 'take photos, and it explains, translate, historical history etc., ask anything then teach anything map, location, any tourist spot.' The travel sibling of MY TUTOR (No. 108): where the Tutor turns a book page into a lesson, the Guide turns a place into a story.",
           "ポケットの中のツアーガイド。標識や案内板、メニューの写真を撮ると、その文字を読み、やさしい言葉で説明し、英語と日本語の観光ワードを翻訳し、日本・フィリピン・世界の名所28か所のガイドブックからその場所の歴史を教えてくれます。地図と位置情報、質問デスクつき。教えるのは、ガイドブックと写真の言葉だけです。",
           "2026年12月14日の創設者の言葉そのまま：『写真を撮ると、説明し、翻訳し、歴史を教えてくれる。何でも聞けて、何でも教えてくれる。地図も、場所も、どんな観光地でも。』MY TUTOR（No. 108）の旅の兄弟。本のページをレッスンに変えるチューターに対し、ガイドは場所を物語に変えます。"],
+        [110, "f7", "MY PERSONAL BUDDY", "https://nickjaimes.github.io/SG-IPAD-FLEET/my-personal-buddy/",
+          "Tell it how you feel — MY PERSONAL BUDDY answers with warm, plain guidance from its own book of life's weathers, reads it aloud if you wish, and introduces the right app from the fleet for whatever you need, with the door open. A companion, not a therapist; your feelings never leave your device. Free, no sign-up.",
+          "The founder's order of December 14, 2026, in his own words: 'Id been Creating MY PERSONAL BUDDY, give emotional advices, introduce what app to use, guide in various aspects etc' — and his ruling the same day: it works by both text and voice — big text always, and a SPEAK button that reads the guidance aloud. The third of his MY companion series, after MY TUTOR (No. 108) and MY TOUR GUIDE (No. 109): where the Tutor teaches and the Guide shows the way, the Buddy stands beside you — 'A friend in your pocket — for every feeling, and every door.'",
+          "今の気持ちを伝えるだけ——MY PERSONAL BUDDYは、人生の天気の本から温かくやさしい言葉で答え、望めば読み上げ、必要なことに合った艦隊のアプリを、扉を開いて紹介します。セラピストではなく、寄り添う仲間。あなたの気持ちは端末の外に出ません。無料、登録不要。",
+          "2026年12月14日の創設者の言葉そのまま：『MY PERSONAL BUDDYを作ってきた。気持ちへのアドバイスをし、どのアプリを使うか紹介し、いろいろな面で導く』——そして同じ日の裁定：文字と声の両方で働く——いつも大きな文字で、そしてガイダンスを読み上げるSPEAKボタンで。MY TUTOR（No. 108）、MY TOUR GUIDE（No. 109）に続く、彼のMYコンパニオンシリーズの三作目。チューターが教え、ガイドが道を示すところで、バディはあなたのそばに立ちます——『ポケットの中の友達——どんな気持ちにも、どんな扉にも。』"],
         ["U4", "f7", "SG WIFI SPEED", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wifi-speed/",
           "The honest Wi-Fi toolkit: a true speed test, a best-spot finder, a DNS race, a slow-down doctor, and history kept on the device itself.",
           "Its honesty line: no app can beat the router or the plan — it finds the real seconds hiding in the setup, and shows them plainly.",
@@ -6063,7 +6068,7 @@
          key "108" has its own one-time pass in migrateLegacy108 below:
          the fleet has claimed № 108 itself (MY TUTOR), but a tick stored
          under 108 before that seating still belongs to U1. */
-      var LESSON_KEY_MIGRATION = { "109": "U2", "110": "U3", "111": "U4", "112": "U5" };
+      var LESSON_KEY_MIGRATION = { "111": "U4", "112": "U5" };
       function migrateProgressKeys() {
         try {
           var raw = localStorage.getItem(STORE_KEY);
@@ -6137,6 +6142,45 @@
             }
           }
           localStorage.setItem(LEGACY_108_FLAG, "1");
+        } catch (e) { /* storage unavailable — nothing to migrate */ }
+      }
+
+      /* ---------- The legacy "109"/"110": one-time pass, under its own flag ---------- */
+      /* Before the U-marks, keys 109/110 belonged to U2/U3; the fleet has
+         now claimed No. 109 (MY TOUR GUIDE) and No. 110 (MY PERSONAL BUDDY).
+         A tick stored under 109 or 110 before those seatings is U2's/U3's,
+         so on the first visit to this build — and only there, under a
+         one-time flag — stored 109/110 move home to U2/U3. The flag is set
+         on that first visit whether or not any tick was stored, so every
+         109/110 ticked from then on is the new lesson's own. Runs at
+         startup, before migrateProgressKeys and any progress read. */
+      var LEGACY_109110_FLAG = STORE_KEY + "-legacy-109110-done";
+      function migrateLegacy109110() {
+        try {
+          if (localStorage.getItem(LEGACY_109110_FLAG)) { return; }
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) {
+            var data = JSON.parse(raw);
+            var map = { "109": "U2", "110": "U3" };
+            if (data && Array.isArray(data.learned)) {
+              var seen = {}, out = [];
+              data.learned.forEach(function (n) {
+                var k = map[String(n)] || n;
+                if (!seen[String(k)]) { seen[String(k)] = true; out.push(k); }
+              });
+              data.learned = out;
+              localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            } else if (data && data.learned && typeof data.learned === "object") {
+              Object.keys(map).forEach(function (oldK) {
+                if (Object.prototype.hasOwnProperty.call(data.learned, oldK)) {
+                  data.learned[map[oldK]] = data.learned[map[oldK]] || data.learned[oldK];
+                  delete data.learned[oldK];
+                }
+              });
+              localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            }
+          }
+          localStorage.setItem(LEGACY_109110_FLAG, "1");
         } catch (e) { /* storage unavailable — nothing to migrate */ }
       }
 
@@ -6995,6 +7039,7 @@
       });
 
       migrateLegacy108();
+      migrateLegacy109110();
       migrateProgressKeys();
       loadProgress();
       render();
