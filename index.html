@@ -8011,6 +8011,22 @@
           });
           var asksFaculty = lower.indexOf("faculty") !== -1 || raw.indexOf("学部") !== -1;
           if (asksFaculty && bestF && bestFScore > 0) { return facultyAnswer(bestF); }
+          /* SG TECH — the founder's own shorthand for lesson № 51,
+             SG DIGITAL FRONTLINE — SG CYBER TECHNOLOGY (his order of
+             Dec 4, 2026: "Build SG CYBER TECHNOLOGY BREAKING NEWS,
+             suggest name"). The scored road below cannot lift it:
+             "sg" is too short to score and "tech" only echoes inside
+             "technology", so the lesson stays under the threshold and
+             the question falls to the honest fallback. The phrase is
+             therefore taught outright, the way the founder's
+             doctrines above are taught. Whole words only — "sg
+             technology" keeps the scored road. Her voice and motion
+             code are untouched. */
+          if (/(^| )sg tech( |$)/.test(q) || words.indexOf("sgtech") !== -1) {
+            var sgTechEntry = null;
+            KB.forEach(function (E) { if (E.n === 51) { sgTechEntry = E; } });
+            if (sgTechEntry) { return lessonAnswer(sgTechEntry); }
+          }
           /* Lessons, exhibits and student minds */
           var best = null, bestScore = 0;
           KB.forEach(function (E) {
