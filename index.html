@@ -5404,7 +5404,7 @@
       ];
 
       /* Lesson: [key, faculty, name, url, whatEN, whyEN, whatJP, whyJP] — the key is the fleet
-         number (№ 1–107), or, for an unnumbered fleet work, the University's own U-mark
+         number (№ 1–108), or, for an unnumbered fleet work, the University's own U-mark
          ("U1"–"U6"); why null = OS default line;
          optional trailing fields [extraEN, extraJP] add one more supporting line under the why line */
       var LESSONS = [
@@ -5719,6 +5719,11 @@
           "Many of these came from AI super-calculation a human mind finds hard to grasp. The archive makes them useful: expounded, innovated on, and grounded in factual ingredients.",
           "創設者の7つの研究ビジョンを展開し、現実の世界と並べたアーカイブ。QTSP、AETHER、一行ずつ検証された効率の主張、フォトニック・エンジン、TCA-AI、セラフ・スタック、そしてプロジェクト・センチネル付きの軌道ハビタット。すべての数字に出典があり、研究で検証できなかったものは付録に正直に記されます。",
           "その多くは、人間の頭では捉えにくいAIの超計算から生まれました。アーカイブはそれを役立つものにします。展開し、革新し、事実という材料で裏づけるのです。"],
+        [108, "f5", "MY TUTOR", "https://nickjaimes.github.io/SG-IPAD-FLEET/my-tutor/",
+          "Photograph a book page, pick a topic, or paste your own text — MY TUTOR turns it into a full lesson with key points, new words, practice questions, a test, flashcards and a study plan, at your level, for any subject. It teaches only from your page's own words. Free, on your device, no sign-up.",
+          "Born from the founder's own order: 'take picture to the books pages or pick topics or any subject, take picture upload to the app, the agent will formulate tutorial method' — and his ruling the same morning: 'My TUTOR can works in all levels and all subjects.'",
+          "本のページを撮影するか、トピックを選ぶか、自分のテキストを貼るだけ——MY TUTORはそれを、要点・新しい言葉・練習問題・テスト・単語カード・学習プランを備えた本格レッスンに変えます。あなたのレベルで、どんな科目でも。教えるのは、あなたのページ自身の言葉だけ。無料、端末の中だけ、登録不要。",
+          "創設者自身の注文から生まれました：『本のページを写真に撮るか、トピックや科目を選んで、写真をアプリにアップロードすれば、エージェントがチュートリアル方法を作ります』——そして同じ朝の裁定：『MY TUTORはすべてのレベルとすべての科目で使えます』。"],
 
         /* Faculty 6 — Health & Care */
         [9, "f6", "HERBAL GUARDIAN", "https://nickjaimes.github.io/SG-IPAD-FLEET/herbal-guardian/",
@@ -6026,25 +6031,29 @@
       function plainName(s) { return s.replace(/^[^\p{L}\p{N}]+/u, ""); }
 
       /* ---------- Lesson keys: fleet numbers and the University's U-marks ---------- */
-      /* Lessons № 1–107 carry their fleet number as the key. The five lessons
+      /* Lessons № 1–108 carry their fleet number as the key. The five lessons
          for unnumbered fleet works carry the University's own U-mark instead
          ("U1"–"U5"), so the University's keys never share the fleet's
          numbering line — the fleet's next app number stays free for the
          fleet itself. U-marked lessons sort after the numbered ones, in U
          order, so they stand where their old keys stood in each faculty
-         and at the head of the New This Week shelf. */
+         and, behind the fleet's newest numbered lesson, at the head of
+         the New This Week shelf. */
       function lessonIsU(key) { return typeof key === "string" && /^U\d+$/.test(key); }
       function lessonBadge(key) { return lessonIsU(key) ? key : "№ " + key; }
       function lessonBadgeJp(key) { return lessonIsU(key) ? key : "№" + key; }
       function lessonSortValue(key) { return lessonIsU(key) ? 1000 + parseInt(key.slice(1), 10) : key; }
 
-      /* ---------- Progress migration: old numeric keys 108–112 become U-marks ---------- */
+      /* ---------- Progress migration: old numeric keys 109–112 become U-marks ---------- */
       /* One-time and idempotent, run at startup BEFORE any progress is read
-         or rendered. Stored ticks keyed "108"–"112" move to "U1"–"U5"; if
+         or rendered. Stored ticks keyed "109"–"112" move to "U2"–"U5"; if
          both an old key and its U-key are stored, the tick survives (the
          merge never overwrites a tick with an untick), and the old numeric
-         keys are removed from storage so nothing is double-counted. */
-      var LESSON_KEY_MIGRATION = { "108": "U1", "109": "U2", "110": "U3", "111": "U4", "112": "U5" };
+         keys are removed from storage so nothing is double-counted. The old
+         key "108" has its own one-time pass in migrateLegacy108 below:
+         the fleet has claimed № 108 itself (MY TUTOR), but a tick stored
+         under 108 before that seating still belongs to U1. */
+      var LESSON_KEY_MIGRATION = { "109": "U2", "110": "U3", "111": "U4", "112": "U5" };
       function migrateProgressKeys() {
         try {
           var raw = localStorage.getItem(STORE_KEY);
@@ -6079,6 +6088,45 @@
             if (changed) { data.learned = obj; }
           } else { return; }
           if (changed) { localStorage.setItem(STORE_KEY, JSON.stringify(data)); }
+        } catch (e) { /* storage unavailable — nothing to migrate */ }
+      }
+
+      /* ---------- The legacy "108": one-time pass, under its own flag ---------- */
+      /* Before the U-marks, key 108 belonged to U1 (SAFE WATER RADAR);
+         the fleet has now claimed № 108 itself (MY TUTOR). A tick stored
+         under 108 before this seating is U1's, so on the first visit to
+         this build — and only there, under a one-time flag — a stored
+         108 moves home to U1. The flag is set on that first visit
+         whether or not any tick was stored, so every 108 ticked from
+         then on is MY TUTOR's own, earned on the new lesson. Runs at
+         startup, before migrateProgressKeys and any progress read. */
+      var LEGACY_108_FLAG = STORE_KEY + "-legacy-108-done";
+      function migrateLegacy108() {
+        try {
+          if (localStorage.getItem(LEGACY_108_FLAG)) { return; }
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) {
+            var data = JSON.parse(raw);
+            if (data && Array.isArray(data.learned)) {
+              var has108 = data.learned.some(function (n) { return String(n) === "108"; });
+              if (has108) {
+                var seen = {}, out = [];
+                data.learned.forEach(function (n) {
+                  var k = String(n) === "108" ? "U1" : n;
+                  if (!seen[String(k)]) { seen[String(k)] = true; out.push(k); }
+                });
+                data.learned = out;
+                localStorage.setItem(STORE_KEY, JSON.stringify(data));
+              }
+            } else if (data && data.learned && typeof data.learned === "object") {
+              if (Object.prototype.hasOwnProperty.call(data.learned, "108")) {
+                data.learned.U1 = data.learned.U1 || data.learned["108"];
+                delete data.learned["108"];
+                localStorage.setItem(STORE_KEY, JSON.stringify(data));
+              }
+            }
+          }
+          localStorage.setItem(LEGACY_108_FLAG, "1");
         } catch (e) { /* storage unavailable — nothing to migrate */ }
       }
 
@@ -6608,17 +6656,24 @@
       }
 
       /* ---------- New This Week shelf: generated from the register ---------- */
-      /* The shelf shows the three newest lessons in LESSONS — the highest
-         fleet numbers, with the U-marked lessons (the newest of all) first
-         in U order —
-         built at render time from the register itself — it refreshes
-         itself with every future lesson and can never go stale. */
+      /* The shelf shows the three newest lessons, built at render time
+         from the register itself: the fleet's newest numbered lesson
+         leads — the latest seating — followed by the U-marked lessons
+         in U order, the University's own newest marks, each new seating
+         displacing the oldest entry. It refreshes itself with every
+         future lesson and can never go stale. */
       var SHELF_JEWELS = ["jb-teal", "jb-blue", "jb-violet"];
       function renderNewShelf() {
         var host = document.getElementById("new-shelf-list");
         if (!host) { return; }
         host.innerHTML = "";
-        var top = LESSONS.slice().sort(function (a, b) { return lessonSortValue(b[0]) - lessonSortValue(a[0]); }).slice(0, 3);
+        var newestNumbered = null;
+        LESSONS.forEach(function (L) {
+          if (!lessonIsU(L[0]) && (newestNumbered === null || L[0] > newestNumbered[0])) { newestNumbered = L; }
+        });
+        var rest = LESSONS.filter(function (L) { return L !== newestNumbered; })
+          .sort(function (a, b) { return lessonSortValue(b[0]) - lessonSortValue(a[0]); });
+        var top = (newestNumbered ? [newestNumbered] : []).concat(rest).slice(0, 3);
         top.forEach(function (L, i) {
           var a = el("a", "shelf-btn jewel-btn " + SHELF_JEWELS[i % SHELF_JEWELS.length]);
           a.href = L[3];
@@ -6929,6 +6984,7 @@
         if (ev.key === "Escape" && !document.getElementById("cert-overlay").hidden) { closeCertificate(); }
       });
 
+      migrateLegacy108();
       migrateProgressKeys();
       loadProgress();
       render();
