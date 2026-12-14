@@ -5958,6 +5958,11 @@
           "On December 14, 2026, the founder asked for the crew's opinion on creating SG BIBLE, chose the name SG BIBLE himself, and approved the features as built: a verse for today, verses for every feeling with the storm verses first, a prayer book — including a prayer for workers far from home — the great stories told plain, reading plans, saved verses, a SPEAK button on every page, and scripture only from public-domain texts — the King James Version, Ang Dating Biblia (1905), and Japanese in the app's own plain words, labelled as such. Its motto stands on its door: 'The Word in your pocket — for every day, and every storm.'",
           "すべての読者のために開かれた聖書のコンパニオン。今日のみことば、あらゆる気持ちに寄り添うみことば（嵐のみことばを最初に）、一日の時間と故郷を遠く離れた心のための祈りの本、やさしい言葉で語られる偉大な物語、読書プラン、そしてあなた自身が保存したみことば。英語の聖書は欽定訳（King James Version）から一言一句そのままに、タガログ語はAng Dating Biblia（1905年）から、日本語はやさしい言葉で。そしてすべてのページを読み上げることができます。無料、端末の中だけ、登録不要。",
           "2026年12月14日、創設者はSG BIBLEを作ることについてクルーの意見を聞き、SG BIBLEという名前を自ら選び、作られた通りの機能を承認しました。今日のみことば、嵐のみことばを最初にあらゆる気持ちに寄り添うみことば、祈りの本（故郷を遠く離れて働く人のための祈りを含む）、やさしい言葉で語られる偉大な物語、読書プラン、保存したみことば、すべてのページにあるSPEAKボタン、そしてパブリックドメインのテキストだけからの聖書——欽定訳（King James Version）、Ang Dating Biblia（1905年）、そしてアプリ自身のやさしい言葉で、その旨を表示した日本語。その扉にはモットーが立ちます：『ポケットの中のみことば——毎日のために、そして嵐のために。』"],
+        [112, "f7", "MY DOORS", "https://nickjaimes.github.io/SG-IPAD-FLEET/my-doors/",
+          "The visitor's own front porch to the fleet: browse all 111 numbered apps by kind of need or search by name, tap to add the ones you love, and arrange them into your own dashboard of big OPEN doors — with starter decks for safety, family, students and workers far from home. Your deck lives only on your own device. Free, no sign-up.",
+          "The founder had been thinking of this idea and gave it in his own words on December 14, 2026: a 'MY DASHBOARD APP CUSTOMIZER' where the user can choose his/her preferred apps. He asked for an appropriate name and the best shape; the name MY DOORS and its motto — 'Your fleet, your doors — arrange them your way' — were chosen, he ordered the build the same day, and when it stood ready he shared it with his own hand and gave it five stars.",
+          "マイ・ドアーズ（MY DOORS）は、訪問者自身の艦隊への玄関です。番号の付いた111のアプリすべてを、必要の種類ごとに眺めることも、名前で検索することもできます。好きなものをタップして加え、大きなOPENドアの自分だけのダッシュボードへ、自分のやり方で並べ替えられます。安全のため、家族のため、学生のため、そして故郷を遠く離れて働く人のためのスターターデッキ付き。あなたのデッキは、あなた自身の端末の中だけに置かれます。無料、登録不要。",
+          "創設者はこのアイデアを考え続けていて、2026年12月14日に自身の言葉で与えました：『MY DASHBOARD APP CUSTOMIZER』——ユーザーが自分の好きなアプリを選べるもの。彼はふさわしい名前と最良の形を求め、MY DOORSという名前と、そのモットー『あなたの艦隊、あなたのドア——あなたのやり方で並べよう』が選ばれました。彼は同じ日に制作を命じ、出来上がると、自分の手で共有し、五つ星を与えました。"],
         ["U4", "f7", "SG WIFI SPEED", "https://nickjaimes.github.io/SG-IPAD-FLEET/sg-wifi-speed/",
           "The honest Wi-Fi toolkit: a true speed test, a best-spot finder, a DNS race, a slow-down doctor, and history kept on the device itself.",
           "Its honesty line: no app can beat the router or the plan — it finds the real seconds hiding in the setup, and shows them plainly.",
@@ -6077,8 +6082,11 @@
          keys are removed from storage so nothing is double-counted. The old
          key "108" has its own one-time pass in migrateLegacy108 below:
          the fleet has claimed № 108 itself (MY TUTOR), but a tick stored
-         under 108 before that seating still belongs to U1. */
-      var LESSON_KEY_MIGRATION = { "112": "U5" };
+         under 108 before that seating still belongs to U1. Keys 109–112
+         have since received their own one-time passes under their own
+         flags below (migrateLegacy109110, migrateLegacy111 and
+         migrateLegacy112), so this shared map now stands empty. */
+      var LESSON_KEY_MIGRATION = {};
       function migrateProgressKeys() {
         try {
           var raw = localStorage.getItem(STORE_KEY);
@@ -6231,6 +6239,45 @@
             }
           }
           localStorage.setItem(LEGACY_111_FLAG, "1");
+        } catch (e) { /* storage unavailable — nothing to migrate */ }
+      }
+
+
+      /* ---------- The legacy "112": one-time pass, under its own flag ---------- */
+      /* Before the U-marks, key 112 belonged to U5 (SG WB + ISO METER); the
+         fleet has now claimed No. 112 itself (MY DOORS). A tick stored under
+         112 before this seating is U5's, so on the first visit to this
+         build — and only there, under a one-time flag — a stored 112 moves
+         home to U5. The flag is set on that first visit whether or not any
+         tick was stored, so every 112 ticked from then on is MY DOORS' own.
+         Runs at startup, before migrateProgressKeys and any progress read. */
+      var LEGACY_112_FLAG = STORE_KEY + "-legacy-112-done";
+      function migrateLegacy112() {
+        try {
+          if (localStorage.getItem(LEGACY_112_FLAG)) { return; }
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) {
+            var data = JSON.parse(raw);
+            var map = { "112": "U5" };
+            if (data && Array.isArray(data.learned)) {
+              var seen = {}, out = [];
+              data.learned.forEach(function (n) {
+                var k = map[String(n)] || n;
+                if (!seen[String(k)]) { seen[String(k)] = true; out.push(k); }
+              });
+              data.learned = out;
+              localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            } else if (data && data.learned && typeof data.learned === "object") {
+              Object.keys(map).forEach(function (oldK) {
+                if (Object.prototype.hasOwnProperty.call(data.learned, oldK)) {
+                  data.learned[map[oldK]] = data.learned[map[oldK]] || data.learned[oldK];
+                  delete data.learned[oldK];
+                }
+              });
+              localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            }
+          }
+          localStorage.setItem(LEGACY_112_FLAG, "1");
         } catch (e) { /* storage unavailable — nothing to migrate */ }
       }
 
@@ -7091,6 +7138,7 @@
       migrateLegacy108();
       migrateLegacy109110();
       migrateLegacy111();
+      migrateLegacy112();
       migrateProgressKeys();
       loadProgress();
       render();
