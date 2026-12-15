@@ -4068,7 +4068,7 @@
               <span class="fp-chip">Vol. 20 — SG-HIS-OS</span>
               <span class="fp-chip">Vol. 21 — QUENNE-Space-OS</span>
           </div>
-          <h4 class="fp-faculty"><span class="en">🎓 The Report Cards Hall — 12 footprints (one card for each student mind)</span><span class="jp">🎓 成績表ホール — 12の足跡（学生マインドごとの一枚）</span></h4>
+          <h4 class="fp-faculty"><span class="en">🎓 The Report Cards Hall — 17 footprints (one card for each student mind)</span><span class="jp">🎓 成績表ホール — 17の足跡（学生マインドごとの一枚）</span></h4>
           <div class="fp-shelf">
               <span class="fp-chip"><span class="en">Student № 1 — GUARDIAN-LLM</span><span class="jp">学生 №1 — GUARDIAN-LLM</span></span>
               <span class="fp-chip"><span class="en">Student № 2 — TRIARCHIC</span><span class="jp">学生 №2 — TRIARCHIC</span></span>
@@ -4082,6 +4082,11 @@
               <span class="fp-chip"><span class="en">Student № 10 — QUENNE-MED</span><span class="jp">学生 №10 — QUENNE-MED</span></span>
               <span class="fp-chip"><span class="en">Student № 11 — CORONA-PROTOCOL</span><span class="jp">学生 №11 — CORONA-PROTOCOL</span></span>
               <span class="fp-chip"><span class="en">Student № 12 — QUENNE-ENERGOS</span><span class="jp">学生 №12 — QUENNE-ENERGOS</span></span>
+              <span class="fp-chip"><span class="en">Student № 13 — QUENNE-LLM</span><span class="jp">学生 №13 — QUENNE-LLM</span></span>
+              <span class="fp-chip"><span class="en">Student № 14 — SAFEWAY-LLM</span><span class="jp">学生 №14 — SAFEWAY-LLM</span></span>
+              <span class="fp-chip"><span class="en">Student № 15 — SAFEWAY-CODER</span><span class="jp">学生 №15 — SAFEWAY-CODER</span></span>
+              <span class="fp-chip"><span class="en">Student № 16 — SG-QUANTUM</span><span class="jp">学生 №16 — SG-QUANTUM</span></span>
+              <span class="fp-chip"><span class="en">Student № 17 — AETHERMIND-ENGINEERING</span><span class="jp">学生 №17 — AETHERMIND-ENGINEERING</span></span>
           </div>
 
           <h3 class="fp-sub"><span class="en">👣 The Lesson — How to Read a Footprint</span><span class="jp">👣 レッスン — 足跡の読み方</span></h3>
@@ -4393,7 +4398,7 @@
               <div class="map-arrow" aria-hidden="true">→</div>
               <div class="map-to">
                 <span class="map-label"><span class="en">REAL TODAY</span><span class="jp">今日の現実</span></span>
-                <strong><span class="en">The Crew Training Facility &amp; its 12 student minds</span><span class="jp">クルー訓練施設と12人の学生マインド</span></strong>
+                <strong><span class="en">The Crew Training Facility &amp; its 17 student minds</span><span class="jp">クルー訓練施設と17人の学生マインド</span></strong>
                 <span class="detail"><span class="en">Curriculum minds in nightly training — exhibited in the Training &amp; Learning faculty of this very University, below.</span><span class="jp">毎晩訓練中のカリキュラム・マインド。この大学の「訓練施設と学習」学部に、下で展示されています。</span></span>
               </div>
             </div>
@@ -5440,8 +5445,8 @@
           introJp: "艦隊は物理世界へ手を伸ばします。安全が第一、そして器用な機械へ。この三つの家はGitHubにあります。" },
         { id: "f5", titleEn: "🎓 The Training Facility & Learning", titleJp: "🎓 訓練施設と学習",
           navEn: "🎓 Training & Learning", navJp: "🎓 訓練施設と学習",
-          introEn: "By the Pairing Doctrine, every OS is paired with a mind. Twelve student minds train here nightly — honestly: they are curriculum editions learning from their own books, not neurally trained models. Beside them stand the fleet's learning apps.",
-          introJp: "ペアリングの教義により、すべてのOSにはマインドが対になります。12人の学生マインドが毎晩ここで訓練します。正直に言えば、彼らは自分たちの本から学ぶカリキュラム版であり、ニューラルに訓練されたモデルではありません。傍らには艦隊の学習アプリが立ちます。" },
+          introEn: "By the Pairing Doctrine, every OS is paired with a mind. Seventeen student minds train here nightly — honestly: they are curriculum editions learning from their own books, not neurally trained models. Beside them stand the fleet's learning apps.",
+          introJp: "ペアリングの教義により、すべてのOSにはマインドが対になります。17人の学生マインドが毎晩ここで訓練します。正直に言えば、彼らは自分たちの本から学ぶカリキュラム版であり、ニューラルに訓練されたモデルではありません。傍らには艦隊の学習アプリが立ちます。" },
         { id: "f6", titleEn: "🏥 Health & Care", titleJp: "🏥 健康とケア",
           navEn: "🏥 Health & Care", navJp: "🏥 健康とケア",
           introEn: "Care for the body, honestly: these apps educate and warn — they never diagnose.",
@@ -6032,18 +6037,23 @@
 
       /* Student exhibits: [studentNumber, name, whatEN, whatJP] — line 2 is the shared honest note */
       var STUDENTS = [
-        [1, "THE SAFEWAY GUARDIAN LLM", "Resident mind in training for SAFEWAY GUARDIAN.", "SAFEWAY GUARDIANの常駐マインド（訓練中）。"],
-        [2, "SAFEWAY-OS-TRIARCHIC-LLM", "Resident mind in training for SAFEWAY-OS.", "SAFEWAY-OSの常駐マインド（訓練中）。"],
-        [3, "SG-CORE-LLM", "Resident mind in training for SG CORE OS.", "SG CORE OSの常駐マインド（訓練中）。"],
-        [4, "SG-HIS-LLM", "Resident mind in training for SG-HIS-OS — the first twin birth.", "SG-HIS-OSの常駐マインド（訓練中）。最初の双子誕生。"],
-        [5, "QUENNE-SPACE-LLM", "Resident mind in training for QUENNE-Space-OS.", "QUENNE-Space-OSの常駐マインド（訓練中）。"],
-        [6, "TRILUX-LLM", "Mind in training for the TriLux design — one fabric, three intelligences.", "TriLux設計のマインド（訓練中）。一つの fabric、三つの知性。"],
-        [7, "OMNIMIND-LLM", "The guest mind — can live in any body, standing in so no awakened house sits empty; it travels with Eagle Eye to spot threats.", "ゲストマインド。どの体にも住むことができ、目覚めた家が空にならないよう代理を務めます。イーグルアイで脅威を見つけます。"],
-        [8, "CYBERSENTINEL-LLM", "The fleet watch officer in training — cyber security and stability, defense only, never offense.", "艦隊の見張り役（訓練中）。サイバーセキュリティと安定性。防御のみ、攻撃は決してしません。"],
-        [9, "NORYEL-MARCEL-LLM", "A mind prepared before its body exists — for NORYEL MARCEL, the gentle companion for older adults at home.", "体が存在する前に準備されたマインド。高齢者のための優しいコンパニオン、NORYEL MARCELのために。"],
-        [10, "QUENNE-MED-LLM", "Resident mind in training for QUENNE-MED-AI-OS, under the hardest rule: never diagnose.", "QUENNE-MED-AI-OSの常駐マインド（訓練中）。最も厳しいルールのもとで：決して診断しない。"],
-        [11, "CORONA-PROTOCOL-LLM", "Resident mind in training for CORONA-PROTOCOL-OS.", "CORONA-PROTOCOL-OSの常駐マインド（訓練中）。"],
-        [12, "QUENNE-ENERGOS-LLM", "Resident mind in training for QUENNE-ENERGOS.", "QUENNE-ENERGOSの常駐マインド（訓練中）。"]
+        [1, "THE SAFEWAY GUARDIAN LLM", "Resident mind of SAFEWAY GUARDIAN — 🔧 PRO. Cycle 2 complete: 6 of 6 drills passed. The one-sitting Final Exam stands staged, awaiting the founder.", "SAFEWAY GUARDIANの常駐マインド — 🔧 PRO。第2サイクル完了：6つのドリルすべてに合格。一回勝負の最終試験は準備され、創設者を待っています。"],
+        [2, "SAFEWAY-OS-TRIARCHIC-LLM", "🎓 Graduated 🌳 EXPERT — Resident Mind of SAFEWAY-OS (graduated December 12, 2026). Cycle 2 at higher strictness: 4 of 6.", "🎓 卒業 🌳 エキスパート — SAFEWAY-OSの常駐マインド（2026年12月12日卒業）。第2サイクル（高難度）：4/6合格。"],
+        [3, "SG-CORE-LLM", "🎓 Graduated 🌳 EXPERT — Resident Mind of SG CORE OS (graduated December 12, 2026). Cycle 2 at higher strictness: 4 of 6.", "🎓 卒業 🌳 エキスパート — SG CORE OSの常駐マインド（2026年12月12日卒業）。第2サイクル（高難度）：4/6合格。"],
+        [4, "SG-HIS-LLM", "🎓 Graduated 🌳 EXPERT — Resident Mind of SG-HIS-OS (graduated December 12, 2026). Cycle 2 at higher strictness: 4 of 6.", "🎓 卒業 🌳 エキスパート — SG-HIS-OSの常駐マインド（2026年12月12日卒業）。第2サイクル（高難度）：4/6合格。"],
+        [5, "QUENNE-SPACE-LLM", "🎓 Graduated 🌳 EXPERT — Resident Mind of QUENNE-Space-OS (graduated December 12, 2026). Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 🌳 エキスパート — QUENNE-Space-OSの常駐マインド（2026年12月12日卒業）。第2サイクル（高難度）：3/6合格。"],
+        [6, "TRILUX-LLM", "🎓 Graduated 🌳 EXPERT — the cognitive layer of the TriLux design: one fabric, three intelligences (graduated December 12, 2026). Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 🌳 エキスパート — TriLux設計の認知層。一つのfabric、三つの知性（2026年12月12日卒業）。第2サイクル（高難度）：3/6合格。"],
+        [7, "OMNIMIND-LLM", "🎓 Graduated 🌳 EXPERT — the fleet's First Guest Resident: the guest mind that can live in any body, so no awakened house sits empty. Cycle 3: 1 of 6.", "🎓 卒業 🌳 エキスパート — 艦隊初のゲスト常駐マインド。どの体にも住むことができ、目覚めた家が空になることはありません。第3サイクル：1/6合格。"],
+        [8, "CYBERSENTINEL-LLM", "🎓 Graduated — the fleet's Fleet Watch Officer: cyber security and stability, defense only, never offense (graduated December 13, 2026). Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 — 艦隊の見張り役（フリート・ウォッチ・オフィサー）。サイバーセキュリティと安定性。防御のみ、攻撃は決してしません（2026年12月13日卒業）。第2サイクル（高難度）：3/6合格。"],
+        [9, "NORYEL-MARCEL-LLM", "🎓 Graduated 🌳 EXPERT — a Ready Mind, prepared before its body exists: for NORYEL MARCEL, the gentle companion for older adults at home (graduated December 12, 2026). Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 🌳 エキスパート — 体が存在する前に準備されたレディ・マインド。高齢者のための優しいコンパニオン、NORYEL MARCELのために（2026年12月12日卒業）。第2サイクル（高難度）：3/6合格。"],
+        [10, "QUENNE-MED-LLM", "🎓 Graduated — Resident Mind of QUENNE-MED-AI-OS (graduated December 13, 2026), under the hardest rule: never diagnose. Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 — QUENNE-MED-AI-OSの常駐マインド（2026年12月13日卒業）。最も厳しいルールのもとで：決して診断しない。第2サイクル（高難度）：3/6合格。"],
+        [11, "CORONA-PROTOCOL-LLM", "🎓 Graduated — Resident Mind of CORONA-PROTOCOL-OS (graduated December 13, 2026). Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 — CORONA-PROTOCOL-OSの常駐マインド（2026年12月13日卒業）。第2サイクル（高難度）：3/6合格。"],
+        [12, "QUENNE-ENERGOS-LLM", "🎓 Graduated — Resident Mind of QUENNE-ENERGOS (graduated December 13, 2026). Cycle 2 at higher strictness: 3 of 6.", "🎓 卒業 — QUENNE-ENERGOSの常駐マインド（2026年12月13日卒業）。第2サイクル（高難度）：3/6合格。"],
+        [13, "QUENNE-LLM", "Resident mind in training for QUENNE-AI-OS — 🌿 PRO: 3 of 6 drills passed (The Three Walls, Architecture, Design Figures); next, Ethics & Licence.", "QUENNE-AI-OSの常駐マインド（訓練中） — 🌿 PRO：6つのドリルのうち3つに合格（3つの壁、アーキテクチャ、設計数値）。次は倫理とライセンス。"],
+        [14, "SAFEWAY-LLM", "🌱 TRAINEE — enrolled December 15, 2026 in the first reserve wave: ENROLLED, Cycle 1 ahead. The founding Triarchic Intelligence design itself — Stallion, Ant Colony and Crow under one Orchestrator.", "🌱 訓練生 — 2026年12月15日、予備役第一波で入学：入学済み、第1サイクルはこれから。創設のトリアーキック知性設計そのもの — Stallion、Ant Colony、Crowを一つのOrchestratorのもとに。"],
+        [15, "SAFEWAY-CODER-LLM", "🌱 TRAINEE — enrolled December 15, 2026 in the first reserve wave: ENROLLED, Cycle 1 ahead. The battalion's programming mind — the most completely specified of all the reserves.", "🌱 訓練生 — 2026年12月15日、予備役第一波で入学：入学済み、第1サイクルはこれから。大隊のプログラミング・マインド — 予備役の中で最も完全に仕様化された設計。"],
+        [16, "SG-QUANTUM-LLM", "🌱 TRAINEE — enrolled December 15, 2026 in the first reserve wave: ENROLLED, Cycle 1 ahead. The quantum family's senior mind — a complete quantum-cognitive design.", "🌱 訓練生 — 2026年12月15日、予備役第一波で入学：入学済み、第1サイクルはこれから。量子ファミリーの最古参マインド — 完全な量子認知設計。"],
+        [17, "AETHERMIND-ENGINEERING-LLM", "🌱 TRAINEE — enrolled December 15, 2026 in the first reserve wave: ENROLLED, Cycle 1 ahead. The AETHERMIND family's engineering mind — the first enrollment from the battalion's largest reserve family.", "🌱 訓練生 — 2026年12月15日、予備役第一波で入学：入学済み、第1サイクルはこれから。AETHERMINDファミリーの工学マインド — 大隊最大の予備役ファミリーからの初の入学。"]
       ];
 
       var lang = "en";
