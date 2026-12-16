@@ -2824,7 +2824,13 @@
         font-weight: 700;
         color: var(--gold-bright);
       }
-    </style>
+    
+      /* ——— The Opening Film (seated Dec 16, 2026, founder's order) ——— */
+      .opening-film { text-align: center; padding: 18px 10px 6px; }
+      .opening-film-title { font-family: Cinzel, serif; color: var(--gold, #c9a227); font-size: clamp(19px, 3.4vw, 27px); margin: 4px 0 10px; letter-spacing: .04em; }
+      .opening-film-screen { width: 430px; max-width: 94vw; height: auto; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
+      .opening-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
+</style>
   </head>
   <body class="lang-en">
     <header class="masthead">
@@ -2978,6 +2984,12 @@
     </nav>
 
     <main>
+      <section class="opening-film" aria-label="The Opening Film / オープニングフィルム">
+        <h2 class="opening-film-title"><span class="en">🎬 THE OPENING FILM — Welcome to the University</span><span class="jp">🎬 オープニングフィルム ― 大学へようこそ</span></h2>
+        <video class="opening-film-screen" controls playsinline preload="none" poster="assets/university-opening-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/sg-university-opening-film.mp4"></video>
+        <p class="opening-film-note"><span class="en">Tap to play — the film streams only when you ask. 40 seconds.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。40秒。</span></p>
+      </section>
+
       <nav class="hall-doors" aria-label="The Creation Chain and the Algorithm Records Hall / 創造のチェーンとアルゴリズム記録ホール">
         <button type="button" class="step-btn jewel-btn hall-door-btn" id="door-chain"><span class="en">⛓️ THE CREATION CHAIN — The Founder's Method</span><span class="jp">⛓️ 創造のチェーン ― 創設者の方法</span></button>
         <button type="button" class="step-btn jewel-btn jb-blue hall-door-btn" id="door-records"><span class="en">📚 THE ALGORITHM RECORDS HALL</span><span class="jp">📚 アルゴリズム記録ホール</span></button>
