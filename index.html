@@ -2834,7 +2834,8 @@
       /* ——— The Creation Chain Film (seated Dec 17, 2026, founder's order) ——— */
       .creation-chain-film { text-align: center; padding: 18px 10px 6px; }
       .creation-chain-film-title { font-family: Cinzel, serif; color: var(--gold, #c9a227); font-size: clamp(19px, 3.4vw, 27px); margin: 4px 0 10px; letter-spacing: .04em; }
-      .creation-chain-film-screen { width: 430px; max-width: 94vw; height: auto; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
+      .creation-chain-film-frame { width: 100%; max-width: 430px; margin: 0 auto; line-height: 0; }
+      .creation-chain-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
       .creation-chain-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
 </style>
   </head>
@@ -3021,7 +3022,7 @@
           <div id="chain-content"></div>
           <section class="creation-chain-film" aria-label="The Creation Chain Film / 創造のチェーンの映画">
             <h3 class="creation-chain-film-title"><span class="en">⛓️ THE CREATION CHAIN — The Film</span><span class="jp">⛓️ 創造のチェーン ― 映画</span></h3>
-            <video class="creation-chain-film-screen" controls playsinline preload="none" poster="assets/creation-chain-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/the-creation-chain-film.mp4"></video>
+            <div class="creation-chain-film-frame"><video class="creation-chain-film-screen" controls playsinline preload="none" poster="assets/creation-chain-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/the-creation-chain-film.mp4"></video></div>
             <p class="creation-chain-film-note"><span class="en">Tap to play — the film streams only when you ask. 78 seconds: the chain, stage by stage.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。78秒 ― チェーンを一段ずつ。</span></p>
           </section>
           <article class="book-record" aria-labelledby="book-record-title">
