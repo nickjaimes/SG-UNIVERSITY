@@ -2864,6 +2864,13 @@
       .turmite-hl-quote .turmite-hl-attr { margin-top: 0.4rem; font-size: 0.98rem; color: var(--sky); }
       .rec-card-highlight { border: 3px solid var(--gold-bright); box-shadow: 0 0 0 2px var(--gold-deep), 0 0 18px rgba(201, 162, 39, 0.45), inset 0 0 0 2px rgba(0, 10, 60, 0.55); }
       .rec-badge-highlight { background: var(--gold); color: var(--gold-ink); border-color: var(--gold-bright); }
+
+      /* ——— Safeway Guardian — The Film, under the banner (seated Dec 17, 2026, founder's order) ——— */
+      .guardian-film { text-align: center; padding: 14px 10px 2px; }
+      .guardian-film-title { font-family: Cinzel, serif; color: var(--gold, #c9a227); font-size: clamp(19px, 3.4vw, 27px); margin: 4px 0 10px; letter-spacing: .04em; }
+      .guardian-film-frame { width: 100%; max-width: 430px; margin: 0 auto; line-height: 0; }
+      .guardian-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
+      .guardian-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
 </style>
   </head>
   <body class="lang-en">
@@ -2995,6 +3002,11 @@
           <span class="sg-plaque-jp">大切なアプリ — ワンタップ</span>
         </a>
       </div>
+      <section class="guardian-film" aria-label="Safeway Guardian — The Film / SAFEWAY GUARDIAN ― 映画">
+        <h2 class="guardian-film-title"><span class="en">🎬 SAFEWAY GUARDIAN — THE FILM</span><span class="jp">🎬 SAFEWAY GUARDIAN ― 映画</span></h2>
+        <div class="guardian-film-frame"><video class="guardian-film-screen" controls playsinline preload="none" poster="assets/safeway-guardian-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/safeway-guardian-film.mp4"></video></div>
+        <p class="guardian-film-note"><span class="en">Tap to play — the film streams only when you ask. 25 seconds: meet the vital app.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。25秒：大切なアプリに会いましょう。</span></p>
+      </section>
       <div class="lang-toggle" role="group" aria-label="Language / 言語">
         <button type="button" id="btn-en" aria-pressed="true">English</button>
         <button type="button" id="btn-jp" aria-pressed="false">日本語</button>
