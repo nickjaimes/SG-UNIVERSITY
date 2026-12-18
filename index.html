@@ -2646,7 +2646,7 @@
         .hall-doors { grid-template-columns: 1fr 1fr; }
       }
       .hall-door-btn { width: 100%; }
-      .chain-hall, .records-hall, .book-hall {
+      .chain-hall, .records-hall, .book-hall, .fam-hall {
         margin-top: 1.6rem;
         background: linear-gradient(180deg, var(--surface-2) 0%, var(--surface) 100%);
         border: 3px solid #ffffff;
@@ -2655,8 +2655,8 @@
         padding: 1.4rem 1.3rem 1.5rem;
       }
       .chain-hall { border-color: var(--gold-bright); }
-      .chain-hall h2, .records-hall h2, .book-hall h2 { margin: 0; font-size: clamp(1.4rem, 4vw, 2rem); }
-      .chain-hall .section-body, .records-hall .section-body, .book-hall .section-body { margin-top: 1.15rem; }
+      .chain-hall h2, .records-hall h2, .book-hall h2, .fam-hall h2 { margin: 0; font-size: clamp(1.4rem, 4vw, 2rem); }
+      .chain-hall .section-body, .records-hall .section-body, .book-hall .section-body, .fam-hall .section-body { margin-top: 1.15rem; }
       .chain-founding {
         margin: 0 auto 1rem;
         max-width: 58rem;
@@ -2775,6 +2775,16 @@
          2026. Same navy-and-gold house dress as the other halls; big
          print, one chapter per readable block. */
       .book-hall { border-color: var(--gold-bright); }
+      /* ---------- THE NEUROMORPHIC FAMILY — the Fabric Lineage ---------- */
+      /* Seated by the founder's word on December 18, 2026: the whole
+         fabric family in date order, root to living door. Same navy-and-
+         gold house dress as the other halls. */
+      .fam-hall { border-color: var(--gold-bright); }
+      .fam-intro { margin: 0 auto 1.3rem; max-width: 58rem; text-align: center; font-size: 1.1rem; line-height: 1.7; color: var(--ink); }
+      .fam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(21rem, 100%), 1fr)); gap: 1rem; }
+      .fam-card .fam-motto { font-style: italic; color: var(--gold-bright); }
+      .fam-card .fam-date { color: var(--muted); font-size: 0.98rem; }
+      .fam-card.living { box-shadow: 0 0 0 2px var(--gold) inset, var(--shadow), inset 0 0 0 2px rgba(0, 10, 60, 0.55); }
       .book-intro { margin: 0 auto 1.2rem; max-width: 58rem; font-size: 1.1rem; line-height: 1.7; color: var(--ink); }
       .threads { max-width: 58rem; margin: 0 auto 1.6rem; background: var(--navy-deep); border: 3px solid var(--gold-bright); border-radius: 12px; box-shadow: inset 0 0 0 2px rgba(0, 10, 60, 0.55); padding: 1rem 1.1rem 1.1rem; }
       .threads-kicker { margin: 0 0 0.8rem; font-family: "Playfair Display", "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; color: var(--sky); }
@@ -2886,7 +2896,7 @@
       .closing h2, .grad-hall h2, .search-label, .start-here h2, .new-shelf h2,
       .enroll-desk h2, .chancellor h2, .todays-class h2, .clara-name,
       .patrol h2, .about h2, .footprints h2, .books h2, .vlab h2,
-      .video-tour h2, .chain-hall h2, .records-hall h2, .book-hall h2 {
+      .video-tour h2, .chain-hall h2, .records-hall h2, .book-hall h2, .fam-hall h2 {
         font-family: var(--font-heading);
         font-weight: 800;
         letter-spacing: 0.015em;
@@ -3397,6 +3407,106 @@
           <hr class="book-rule" />
           <p class="book-end-line"><em>As told by Nick Santiago on the evening of December 17, 2026, and polished at his request. His quoted words are kept exactly as he spoke them.</em></p>
           <p class="book-motto"><span class="en">EVERY INVENTION TELLS A STORY. EVERY STORY PROTECTS A LIFE.</span><span class="jp">EVERY INVENTION TELLS A STORY. EVERY STORY PROTECTS A LIFE.</span></p>
+        </div>
+      </section>
+
+      <section class="fam-hall is-closed" id="neuromorphic-family" aria-labelledby="fam-hall-title">
+        <h2 id="fam-hall-title">
+          <button type="button" class="section-toggle" data-static-toggle aria-expanded="false" aria-controls="fam-body">
+            <span class="toggle-label"><span class="en">🧠 THE NEUROMORPHIC FAMILY — The Fabric Lineage</span><span class="jp">🧠 ニューロモルフィック・ファミリー ― ファブリックの系譜</span></span>
+            <span class="toggle-icon" aria-hidden="true">▸</span>
+          </button>
+        </h2>
+        <div class="section-body" id="fam-body" hidden>
+          <p class="fam-intro"><span class="en">One family, nine members, in the order they were born. The fabric idea rose first on November 8, 2025, and grew for over a year in the founder's repositories — a memory fabric, a research supercomputer, a server operating system, an edge engine, a 6G fabric, a cryogenic platform. On December 18, 2026, the family received its first living door: № 130. Every card below speaks in its own paper's words, and its door opens that paper.</span><span class="jp">一つの家族、九つのメンバー。生まれた順に並んでいます。ファブリックの発想は2025年11月8日に最初に立ち上がり、創設者のリポジトリの中で一年以上育ちました ― メモリファブリック、研究スーパーコンピュータ、サーバー用オペレーティングシステム、エッジエンジン、6Gファブリック、極低温プラットフォーム。そして2026年12月18日、この一家は初めて生きた扉を持ちました。第130番です。下のカードはすべて、各メンバーの論文自身の言葉で語り、その扉はその論文を開きます。</span></p>
+          <div class="fam-grid">
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge exhibit-badge"><span class="en">🌱 THE ROOT · 1 OF 9</span><span class="jp">🌱 根 · 9つのうち1番目</span></span></div>
+              <h3 class="card-name"><span class="en">🧠 SG QUANTUM NEUROMORPHIC SYSTEM FABRIC</span><span class="jp">🧠 SG QUANTUM NEUROMORPHIC SYSTEM FABRIC</span></h3>
+              <p class="fam-motto"><span class="en">"Quantum Computing + Neuromorphic Engineering + Distributed System Fabric"</span><span class="jp">「量子コンピューティング＋ニューロモルフィック工学＋分散システムファブリック」</span></p>
+              <p><span class="en">The family's root: an architecture that merges quantum parallel processing with brain-inspired neural networks and self-organizing distributed intelligence — in its own paper's words.</span><span class="jp">一家の根です。量子並列処理と、脳から着想を得たニューラルネットワーク、自己組織化する分散知性を一つに融合するアーキテクチャ ― その論文自身の言葉です。</span></p>
+              <p class="fam-date"><span class="en">Born November 8, 2025 — the first fabric.</span><span class="jp">2025年11月8日生まれ ― 最初のファブリックです。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/SG-QUANTUM-NEUROMORPHIC-SYSTEM-MAINTENANCE-FABRIC-" target="_blank" rel="noopener"><span class="en">🚪 Open the Root's Paper</span><span class="jp">🚪 根の論文を開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge"><span class="en">🛡️ 2 OF 9</span><span class="jp">🛡️ 9つのうち2番目</span></span></div>
+              <h3 class="card-name"><span class="en">🛡️ QUANTUM GUARDIAN NEUROMORPHIC SYSTEM FABRIC</span><span class="jp">🛡️ QUANTUM GUARDIAN NEUROMORPHIC SYSTEM FABRIC</span></h3>
+              <p class="fam-motto"><span class="en">"Memory that thinks, protects, and evolves."</span><span class="jp">「考え、守り、進化するメモリ。」</span></p>
+              <p><span class="en">The Quantum Guardian Neuromorphic Memory Fabric (GGNMF) — quantum computing, neuromorphic engineering, and AI-driven autonomous protection in a single memory substrate.</span><span class="jp">Quantum Guardian Neuromorphic Memory Fabric（GGNMF）― 量子コンピューティング、ニューロモルフィック工学、AIによる自律的な保護を、一つのメモリ基盤に結んだものです。</span></p>
+              <p class="fam-date"><span class="en">Born December 23, 2025.</span><span class="jp">2025年12月23日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/QUANTUM-GUARDIAN-NEUROMORPHIC-SYSTEM-FABRIC-" target="_blank" rel="noopener"><span class="en">🚪 Open the Guardian Fabric</span><span class="jp">🚪 ガーディアンのファブリックを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge"><span class="en">🏦 3 OF 9</span><span class="jp">🏦 9つのうち3番目</span></span></div>
+              <h3 class="card-name"><span class="en">🏦 QGNSF BANKING SYSTEM</span><span class="jp">🏦 QGNSF BANKING SYSTEM</span></h3>
+              <p><span class="en">The Quantum Guardian Neuromorphic System Fabric (QGNSF), implemented as a banking system — the family's fabric carried into finance, in its own paper's words.</span><span class="jp">Quantum Guardian Neuromorphic System Fabric（QGNSF）を銀行システムとして実装したものです ― 一家のファブリックを金融の世界へ運んだ一員、その論文自身の言葉です。</span></p>
+              <p class="fam-date"><span class="en">Born December 24, 2025.</span><span class="jp">2025年12月24日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/QGNSF-BANKING-SYSTEM-" target="_blank" rel="noopener"><span class="en">🚪 Open the Banking System</span><span class="jp">🚪 銀行システムを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge"><span class="en">🔬 4 OF 9</span><span class="jp">🔬 9つのうち4番目</span></span></div>
+              <h3 class="card-name"><span class="en">🔬 CEREBRA-Q</span><span class="jp">🔬 CEREBRA-Q</span></h3>
+              <p><span class="en">A research reference architecture for quantum–neuromorphic–classical computing: three kinds of computation co-designed as a single governed fabric. Its paper says plainly — a research and simulation framework, not a deployed supercomputer.</span><span class="jp">量子・ニューロモルフィック・古典コンピューティングのための研究リファレンスアーキテクチャです。三つの計算を、一つの統治されたファブリックとして共に設計します。その論文は率直に記しています ― これは研究とシミュレーションの枠組みであり、実働するスーパーコンピュータではありません。</span></p>
+              <p class="fam-date"><span class="en">Born December 28, 2025.</span><span class="jp">2025年12月28日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/CEREBRA-Q" target="_blank" rel="noopener"><span class="en">🚪 Open CEREBRA-Q</span><span class="jp">🚪 CEREBRA-Qを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge exhibit-badge"><span class="en">🖥️ THE FAMILY'S OPERATING SYSTEM · 5 OF 9</span><span class="jp">🖥️ 一家のオペレーティングシステム · 9つのうち5番目</span></span></div>
+              <h3 class="card-name"><span class="en">🖥️ CELEBRA-Q SERVER OS</span><span class="jp">🖥️ CELEBRA-Q SERVER OS</span></h3>
+              <p class="fam-motto"><span class="en">"We don't build better computers — we create computational ecosystems where intelligence emerges."</span><span class="jp">「私たちはより良いコンピュータを作るのではない ― 知性が芽生える計算の生態系を創るのだ。」</span></p>
+              <p><span class="en">Enterprise-Grade Quantum-Neuromorphic Cloud Operating System — the family's own OS, built to deploy, manage, and orchestrate quantum-neuromorphic ecosystems at data center scale.</span><span class="jp">エンタープライズグレードの量子ニューロモルフィック・クラウドオペレーティングシステムです。データセンター規模で量子ニューロモルフィックの生態系を配備し、管理し、統括するために作られた、一家のオペレーティングシステムです。</span></p>
+              <p class="fam-date"><span class="en">Born December 29, 2025.</span><span class="jp">2025年12月29日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/CELEBRA-Q-SERVER-OS" target="_blank" rel="noopener"><span class="en">🚪 Open the Family's OS</span><span class="jp">🚪 一家のOSを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge"><span class="en">⚡ 6 OF 9</span><span class="jp">⚡ 9つのうち6番目</span></span></div>
+              <h3 class="card-name"><span class="en">⚡ QUANTUM EDGE NEUROMORPHIC ENGINE — QENE</span><span class="jp">⚡ QUANTUM EDGE NEUROMORPHIC ENGINE ― QENE</span></h3>
+              <p class="fam-motto"><span class="en">"Where quantum uncertainty meets neural dynamics at the edge of reality."</span><span class="jp">「量子の不確かさが、現実の縁で神経のダイナミクスと出会う場所。」</span></p>
+              <p><span class="en">Quantum-enhanced neuromorphic computing for extreme edge intelligence — real-time, energy-efficient, adaptive intelligence on small, resource-constrained edge devices.</span><span class="jp">極限のエッジ知性のための、量子で強化されたニューロモルフィック・コンピューティングです。小さく制約のあるエッジデバイスの上で、リアルタイムに、省エネルギーに、適応する知性を目指します。</span></p>
+              <p class="fam-date"><span class="en">Born January 17, 2026.</span><span class="jp">2026年1月17日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/QUANTUM-EDGE-NEUROMORPHIC-ENGINE-GENE-" target="_blank" rel="noopener"><span class="en">🚪 Open QENE</span><span class="jp">🚪 QENEを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge"><span class="en">📡 7 OF 9</span><span class="jp">📡 9つのうち7番目</span></span></div>
+              <h3 class="card-name"><span class="en">📡 QUANTUM NEUROMORPHIC 6G FABRIC — QN6G-FABRIC</span><span class="jp">📡 QUANTUM NEUROMORPHIC 6G FABRIC ― QN6G-FABRIC</span></h3>
+              <p><span class="en">An open-source framework for building distributed, intelligent computational systems that integrate quantum processing, brain-inspired neuromorphic computing, and 6G communication networks.</span><span class="jp">量子処理、脳から着想を得たニューロモルフィック・コンピューティング、6G通信ネットワークを統合する、分散型の知的な計算システムを作るためのオープンソースの枠組みです。</span></p>
+              <p class="fam-date"><span class="en">Born January 20, 2026.</span><span class="jp">2026年1月20日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/QUANTUM-NEUROMORPHIC-6G-FABRIC" target="_blank" rel="noopener"><span class="en">🚪 Open the 6G Fabric</span><span class="jp">🚪 6Gファブリックを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card">
+              <div class="card-top"><span class="badge"><span class="en">❄️ 8 OF 9</span><span class="jp">❄️ 9つのうち8番目</span></span></div>
+              <h3 class="card-name"><span class="en">❄️ HIQENESY-FAB — HYBRID INTELLIGENT QUANTUM EDGE NEUROMORPHIC SYSTEM FABRIC</span><span class="jp">❄️ HIQENESY-FAB ― ハイブリッド・インテリジェント量子エッジ・ニューロモルフィック・システムファブリック</span></h3>
+              <p><span class="en">In its paper's words: the world's first integrated quantum-neuromorphic computing platform operating at 10 mK temperatures — quantum processing, neuromorphic computing, and edge AI within a unified cryogenic environment.</span><span class="jp">その論文の言葉では、10ミリケルビンの温度で動作する、世界初の統合型量子ニューロモルフィック・コンピューティング・プラットフォームです。量子処理、ニューロモルフィック計算、エッジAIを、一つの極低温環境の中に結びます。</span></p>
+              <p class="fam-date"><span class="en">Born January 23, 2026.</span><span class="jp">2026年1月23日生まれ。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://github.com/nickjaimes/HYBRID-INTELLIGENT-QUANTUM-EDGE-NEUROMORPHIC-SYSTEM-FABRIC-DILUTION-REFRIGERATOR-HIQENESY-FAB-" target="_blank" rel="noopener"><span class="en">🚪 Open HIQENESY-FAB</span><span class="jp">🚪 HIQENESY-FABを開く</span></a>
+              </div>
+            </article>
+            <article class="card fam-card living">
+              <div class="card-top"><span class="badge exhibit-badge"><span class="en">🌟 № 130 · THE LIVING DOOR · 9 OF 9</span><span class="jp">🌟 第130番 · 生きた扉 · 9つのうち9番目</span></span></div>
+              <h3 class="card-name"><span class="en">🌟 NEUROMORPHIC SYSTEM FABRIC</span><span class="jp">🌟 NEUROMORPHIC SYSTEM FABRIC</span></h3>
+              <p class="fam-motto"><span class="en">"Event-Driven Brain-Inspired Compute Mesh"</span><span class="jp">「イベント駆動の、脳から着想を得たコンピュートメッシュ」</span></p>
+              <p><span class="en">The youngest member, and the family's first living door: a mesh of nodes that sleep at rest and wake only when an event touches them — power spent only when something happens. A working web edition: touch it, and it ripples.</span><span class="jp">一番若いメンバーであり、一家の最初の生きた扉です。休んでいるときは眠り、イベントが触れたときだけ目覚めるノードのメッシュ ― 力は、何かが起きたときにだけ使われます。触れば波紋が広がる、実際に動くウェブ版です。</span></p>
+              <p class="fam-date"><span class="en">Born December 18, 2026 — shared and numbered № 130 by the founder's own word.</span><span class="jp">2026年12月18日生まれ ― 創設者自身の言葉により共有され、第130番となりました。</span></p>
+              <div class="card-actions">
+                <a class="enter" href="https://muse.ai/s/neuromorphic-system-fabric-pa6wxnpkbgxmb/_dzm8KzTZ8oCRP_fcPbNFkPH9isqyTqaQZ5PlSPjqgM" target="_blank" rel="noopener"><span class="en">🚪 Open № 130 — The Living Door</span><span class="jp">🚪 第130番 ― 生きた扉を開く</span></a>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
