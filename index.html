@@ -3073,6 +3073,27 @@
       .doors-card-name { display: block; margin: 0.7rem 0 0.5rem; font-family: "Playfair Display", "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif; font-size: 1.32rem; line-height: 1.3; font-weight: 700; color: var(--gold-bright); }
       .doors-card-desc { display: block; font-size: 1.02rem; line-height: 1.6; }
       .doors-card-open { display: inline-block; margin-top: 0.95rem; padding: 0.55rem 1.4rem; border: 2px solid rgba(0, 0, 0, 0.28); border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 46%, rgba(0, 0, 0, 0.10) 100%), linear-gradient(180deg, #c08c14 0%, #96690a 55%, #6e4c04 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30), inset 0 -2px 0 rgba(0, 0, 0, 0.20), 0 5px 0 #4a3202, 0 10px 18px rgba(0, 0, 0, 0.50); font-size: 1.05rem; font-weight: 700; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45); }
+
+      /* ——— The University Film — the Anthem (seated Dec 21, 2026, founder's order) ——— */
+      .university-anthem-film { text-align: center; padding: 18px 10px 6px; }
+      .university-anthem-film-title { font-family: Cinzel, serif; color: var(--gold, #c9a227); font-size: clamp(19px, 3.4vw, 27px); margin: 4px 0 10px; letter-spacing: .04em; }
+      .university-anthem-film-frame { width: 100%; max-width: 680px; margin: 0 auto; line-height: 0; }
+      .university-anthem-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
+      .university-anthem-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
+
+      /* ——— The SG eLIBRARY Film (seated Dec 21, 2026, founder's order) ——— */
+      .elibrary-film { text-align: center; padding: 18px 10px 6px; }
+      .elibrary-film-title { font-family: Cinzel, serif; color: var(--gold, #c9a227); font-size: clamp(19px, 3.4vw, 27px); margin: 4px 0 10px; letter-spacing: .04em; }
+      .elibrary-film-frame { width: 100%; max-width: 680px; margin: 0 auto; line-height: 0; }
+      .elibrary-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
+      .elibrary-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
+
+      /* ——— The University Patrol Film (seated Dec 21, 2026, founder's order) ——— */
+      .patrol-film { text-align: center; padding: 18px 10px 6px; }
+      .patrol-film-title { font-family: Cinzel, serif; color: var(--gold, #c9a227); font-size: clamp(19px, 3.4vw, 27px); margin: 4px 0 10px; letter-spacing: .04em; }
+      .patrol-film-frame { width: 100%; max-width: 430px; margin: 0 auto; line-height: 0; }
+      .patrol-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
+      .patrol-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
 </style>
   </head>
   <body class="lang-en">
@@ -3236,6 +3257,12 @@
         <h2 class="opening-film-title"><span class="en">🎬 THE OPENING FILM — Welcome to the University</span><span class="jp">🎬 オープニングフィルム ― 大学へようこそ</span></h2>
         <div class="opening-film-frame"><video class="opening-film-screen" controls playsinline preload="none" poster="assets/university-opening-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/sg-university-opening-film.mp4"></video></div>
         <p class="opening-film-note"><span class="en">Tap to play — the film streams only when you ask. 40 seconds.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。40秒。</span></p>
+      </section>
+
+      <section class="university-anthem-film" aria-label="The University Film — One Vision. Collective Intelligence. / 大学の映画">
+        <h2 class="university-anthem-film-title"><span class="en">🎬 THE UNIVERSITY FILM — One Vision. Collective Intelligence.</span><span class="jp">🎬 大学の映画 ― 一つのビジョン、集団の知性</span></h2>
+        <div class="university-anthem-film-frame"><video class="university-anthem-film-screen" controls playsinline preload="none" poster="assets/sg-university-anthem-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/sg-university-anthem-film.mp4"></video></div>
+        <p class="university-anthem-film-note"><span class="en">Tap to play — the film streams only when you ask. 20 seconds: the founder, the halls, and the crest of this University.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。20秒 ― 創設者とホール、そしてこの大学の紋章。</span></p>
       </section>
 
       <section class="all-doors" id="all-doors" aria-labelledby="all-doors-title">
@@ -5326,6 +5353,11 @@
           </button>
         </h2>
         <div class="section-body" id="patrol-body" hidden>
+          <section class="patrol-film" aria-label="University Patrol — The Watch · The Film / 大学パトロール ― 見守り隊・映画">
+            <h3 class="patrol-film-title"><span class="en">🎬 UNIVERSITY PATROL — THE WATCH · THE FILM</span><span class="jp">🎬 大学パトロール ― 見守り隊・映画</span></h3>
+            <div class="patrol-film-frame"><video class="patrol-film-screen" controls playsinline preload="none" poster="assets/university-patrol-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/university-patrol-film.mp4"></video></div>
+            <p class="patrol-film-note"><span class="en">Tap to play — the film streams only when you ask. 20 seconds: Clara Shield and the Watch — patrolling, discovering, learning, guiding.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。20秒 ― クララ・シールドと見守り隊 ― 巡回し、発見し、学び、導きます。</span></p>
+          </section>
           <div class="patrol-grid">
             <article class="card">
               <div class="card-top"><span class="badge"><span class="en">On duty daily</span><span class="jp">毎日勤務</span></span></div>
@@ -6284,6 +6316,12 @@
             <span class="fp-pill"><span class="en"><b>692</b> CHAPTERS</span><span class="jp"><b>692</b> 章</span></span>
           </div>
           <p class="fp-sub-lede"><span class="en">The shelf runs № 1–120 — every numbered app bound as a volume — and THE BOOK OF BEGINNINGS stands on the shelf beside them.</span><span class="jp">棚は №1–120 — 番号の付いたすべてのアプリが一冊の本として綴じられ、『はじまりの書』もその隣に立っています。</span></p>
+
+          <section class="elibrary-film" aria-label="SG eLIBRARY — The Film / SG eライブラリー ― 映画">
+            <h3 class="elibrary-film-title"><span class="en">🎬 SG eLIBRARY — THE FILM</span><span class="jp">🎬 SG eライブラリー ― 映画</span></h3>
+            <div class="elibrary-film-frame"><video class="elibrary-film-screen" controls playsinline preload="none" poster="assets/sg-elibrary-film-poster.jpg" src="https://nickjaimes.github.io/QUENNE-FILMS/sg-elibrary-film.mp4"></video></div>
+            <p class="elibrary-film-note"><span class="en">Tap to play — the film streams only when you ask. 10 seconds: a short walk through the library's collections, ending at THE BOOK OF BEGINNINGS.</span><span class="jp">タップで再生 ― 映画はお願いしたときだけ流れます。10秒 ― ライブラリーのコレクションを歩く短い映画、『はじまりの書』で終わります。</span></p>
+          </section>
 
           <h3 class="fp-sub"><span class="en">📚 The Seven Collections</span><span class="jp">📚 7つのコレクション</span></h3>
           <div class="bk-shelf">
