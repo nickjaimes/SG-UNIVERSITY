@@ -2524,27 +2524,51 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        min-height: 3.4rem;
+        min-height: 56px;
         margin-top: 1.5rem;
-        padding: 1.05rem 2.4rem 1.15rem;
-        background: linear-gradient(180deg, rgba(16, 35, 90, 0.94) 0%, rgba(4, 9, 29, 0.96) 100%);
-        border: 1.5px solid var(--gold);
-        border-radius: 3px;
-        box-shadow: inset 0 0 0 4px rgba(3, 8, 26, 0.55), inset 0 0 0 5.5px rgba(201, 162, 39, 0.85), var(--shadow);
-        clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px);
+        padding: 1.15rem 2.6rem 1.25rem;
+        background: linear-gradient(180deg, #f0d67c 0%, #e9c766 34%, #c9a227 68%, #a07d14 100%);
+        border: 2px solid #8a6d1f;
+        border-bottom: 5px solid #6e5610;
+        border-radius: 14px;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55), 0 4px 0 rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 243, 176, 0.7), inset 0 -2px 6px rgba(110, 86, 16, 0.5);
         text-decoration: none;
         max-width: 100%;
-        transition: filter 0.12s ease;
+        cursor: pointer;
+        transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
       }
-      .sg-plaque:hover, .sg-plaque:focus-visible { filter: brightness(1.18); }
+      .sg-plaque:hover, .sg-plaque:focus-visible {
+        filter: brightness(1.07);
+        transform: translateY(-2px);
+        box-shadow: 0 14px 26px rgba(0, 0, 0, 0.6), 0 6px 0 rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 243, 176, 0.75), inset 0 -2px 6px rgba(110, 86, 16, 0.5);
+      }
+      .sg-plaque:active {
+        transform: translateY(2px);
+        border-bottom-width: 2px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 243, 176, 0.55), inset 0 -1px 4px rgba(110, 86, 16, 0.6);
+      }
+      .sg-plaque-open {
+        margin-top: 0.6rem;
+        padding: 0.3rem 1.15rem;
+        font-size: 1rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        line-height: 1.35;
+        color: #f7f3e8;
+        background: #081638;
+        border: 1px solid #03081a;
+        border-radius: 999px;
+        box-shadow: inset 0 1px 0 rgba(247, 243, 232, 0.25), 0 2px 5px rgba(0, 0, 0, 0.35);
+        text-align: center;
+      }
       .sg-plaque-main {
         font-family: "Cinzel Decorative", "Cinzel", "Playfair Display", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
         font-size: clamp(1.35rem, 4.6vw, 1.95rem);
         font-weight: 700;
         letter-spacing: 0.07em;
         line-height: 1.2;
-        color: #e9c766;
-        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+        color: #081638;
+        text-shadow: 0 1px 0 rgba(255, 243, 176, 0.55);
         overflow-wrap: anywhere;
         text-align: center;
       }
@@ -2554,7 +2578,7 @@
         font-style: italic;
         font-size: clamp(1.02rem, 3vw, 1.25rem);
         line-height: 1.3;
-        color: #f5edd6;
+        color: #10235a;
         text-align: center;
       }
       .sg-plaque-jp {
@@ -2562,7 +2586,7 @@
         font-size: 0.95rem;
         font-weight: 700;
         line-height: 1.3;
-        color: var(--gold-bright);
+        color: #10235a;
         text-align: center;
       }
       @media (prefers-reduced-motion: reduce) {
@@ -3331,6 +3355,7 @@
           <span class="sg-plaque-main">SAFEWAY GUARDIAN</span>
           <span class="sg-plaque-sub">The vital app — one tap</span>
           <span class="sg-plaque-jp">大切なアプリ — ワンタップ</span>
+          <span class="sg-plaque-open"><span class="en">▶ OPEN</span><span class="jp">▶ 開く</span></span>
         </a>
       </div>
       <section class="guardian-film" aria-label="Safeway Guardian — The Film / SAFEWAY GUARDIAN ― 映画">
@@ -7622,6 +7647,44 @@
             <span class="en">The QUENNE Research Institute is this University's laboratory. This desk is its first built room: every Institute release is seated here in full, honestly labelled, with its public doors.</span>
             <span class="jp">QUENNE研究所は、この大学の実験室です。このデスクは、研究所の最初の部屋として建てられました。研究所のすべてのリリースは、正直なラベルと公開の扉とともに、全文がここに置かれます。</span>
           </p>
+
+          <article class="qri-release" aria-labelledby="qri-release-002-title">
+            <p class="qri-kicker"><span class="en">QUENNE RESEARCH INSTITUTE — NEWS RELEASE DESK</span><span class="jp">QUENNE研究所 ― ニュースリリース・デスク</span></p>
+            <p class="qri-relno"><span class="badge"><span class="en">Release No. 002</span><span class="jp">リリース第002号</span></span></p>
+            <h3 class="qri-headline" id="qri-release-002-title"><span class="en">TWO MORE WORKS TAKE THEIR SEATS IN THE INSTITUTE</span><span class="jp">二つの作品が、研究所に席を得ました</span></h3>
+            <p class="qri-dateline"><span class="en">Asaka City, Saitama — December 26, 2026</span><span class="jp">埼玉県朝霞市 ― 2026年12月26日</span></p>
+            <div class="diamond-rule" aria-hidden="true"><span class="rule-line"></span><span class="rule-diamond"></span><span class="rule-line"></span></div>
+
+            <p class="qri-body-text"><span class="en">By the Founder's ruling, the Institute's record now carries two works that were missing from this desk.</span><span class="jp">創設者の決定により、研究所の記録には、このデスクに欠けていた二つの作品が加わりました。</span></p>
+
+            <div class="qri-item">
+              <h3><span class="en">1. SG BUDGET AI — Fleet № 183</span><span class="jp">1. SG BUDGET AI ― フリート第183号</span></h3>
+              <p><span class="en">A household money companion: a month board, money in and out, budget pots, an on-device Smart Guide, and a savings goal — in yen, peso and dollar, in English and Japanese. Born on December 24, 2026 and released on December 25, 2026.</span><span class="jp">家計のお供です。月間ボード、お金の出入り、予算ポット、端末上のスマートガイド、そして貯蓄目標を備え、円・ペソ・ドルに対応し、英語と日本語で使えます。2026年12月24日に生まれ、2026年12月25日に公開されました。</span></p>
+              <div class="qri-honest">
+                <p><span class="en"><strong>Honest label:</strong> it keeps its records on the visitor's own device. It gives guidance, never financial advice.</span><span class="jp"><strong>正直なラベル：</strong>記録は訪問者自身の端末に保管されます。これは案内であり、金融アドバイスではありません。</span></p>
+              </div>
+              <p class="qri-doorline">
+                <span class="en">Public door:</span><span class="jp">公開の扉：</span>
+                <a class="enter" href="https://muse.ai/s/sg-budget-ai-xvxu6xaxtxc9vxg7p/Q3VSmvdaXcL08DnYgOko4wail096ByqSdcbeHKShztg" target="_blank" rel="noopener"><span class="en">Open SG BUDGET AI →</span><span class="jp">SG BUDGET AIを開く →</span></a>
+                <span class="qri-door-url">https://muse.ai/s/sg-budget-ai-xvxu6xaxtxc9vxg7p/Q3VSmvdaXcL08DnYgOko4wail096ByqSdcbeHKShztg</span>
+              </p>
+            </div>
+
+            <div class="qri-item">
+              <h3><span class="en">2. QUENNE-MUSIC — the Founder's sung record book</span><span class="jp">2. QUENNE-MUSIC ― 創設者の歌の記録本</span></h3>
+              <p><span class="en">176 songs live, each one a story of the Founder's life transformed into a song. Story shelves, a true player bar, big tap targets and an offline pocket — upgraded on December 26, 2026.</span><span class="jp">176曲が公開中です。一曲一曲が、創設者の人生の物語を歌に変えたものです。物語の棚、本物のプレイヤーバー、大きなタップボタン、そしてオフライン・ポケットを備え、2026年12月26日にアップグレードされました。</span></p>
+              <div class="qri-honest">
+                <p><span class="en"><strong>Honest label:</strong> light copies travel — about 389 MB of music in total, each song about 2.2 MB. The masters stay home.</span><span class="jp"><strong>正直なラベル：</strong>旅をするのは軽いコピーです。音楽は合計で約389MB、一曲あたり約2.2MBです。マスターは家に残ります。</span></p>
+              </div>
+              <p class="qri-doorline">
+                <span class="en">Public door:</span><span class="jp">公開の扉：</span>
+                <a class="enter" href="https://nickjaimes.github.io/QUENNE-MUSIC/" target="_blank" rel="noopener"><span class="en">Open QUENNE-MUSIC →</span><span class="jp">QUENNE-MUSICを開く →</span></a>
+                <span class="qri-door-url">https://nickjaimes.github.io/QUENNE-MUSIC/</span>
+              </p>
+            </div>
+
+            <p class="qri-sign"><span class="en">— QUENNE Initiative · Founder: Nicolas E. Santiago</span><span class="jp">― QUENNEイニシアチブ · 創設者：ニコラス・E・サンティアゴ</span></p>
+          </article>
 
           <article class="qri-release" aria-labelledby="qri-release-title">
             <p class="qri-kicker"><span class="en">QUENNE RESEARCH INSTITUTE — NEWS RELEASE DESK</span><span class="jp">QUENNE研究所 ― ニュースリリース・デスク</span></p>
