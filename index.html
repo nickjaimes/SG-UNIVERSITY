@@ -3089,6 +3089,120 @@
       .patrol-film-screen { width: 100%; max-width: 100%; height: auto; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border: 2px solid var(--gold, #c9a227); border-radius: 14px; background: #000; }
       .patrol-film-note { color: var(--gold, #c9a227); opacity: .85; font-size: 14px; margin: 8px 0 2px; }
 </style>
+  
+    <style>
+      /* QRI News Release Desk dress — carried in with the desk, Dec 26, 2026 (Cascade catch-up). */
+/* ---------- QUENNE RESEARCH INSTITUTE — News Release Desk ---------- */
+      /* The Institute is the University's laboratory; this desk is its
+         first built room. Same house dress as the other halls — DQ navy
+         window, gold serif folding title, starts closed — and inside it
+         the release itself stands as a formal paper: a deep-navy sheet
+         in a gold double frame, its honest labels set apart, and its
+         public doors as gold buttons. */
+      .qri-desk {
+        margin-top: 2.4rem;
+        background: linear-gradient(180deg, var(--surface-2) 0%, var(--surface) 100%);
+        border: 3px solid #ffffff;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow), inset 0 0 0 2px rgba(0, 10, 60, 0.55);
+        padding: 1.4rem 1.3rem 1.5rem;
+      }
+.qri-desk h2 { margin: 0; font-size: clamp(1.4rem, 4vw, 2rem); }
+.qri-desk .section-body { margin-top: 1.15rem; }
+.qri-lede { margin: 0 0 1.2rem; font-size: 1.08rem; max-width: 62rem; }
+.qri-release {
+        background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+        border: 2px solid var(--gold);
+        border-radius: 10px;
+        box-shadow: inset 0 0 0 4px rgba(3, 8, 26, 0.55), inset 0 0 0 5.5px rgba(201, 162, 39, 0.55);
+        padding: 1.6rem 1.3rem 1.7rem;
+      }
+.qri-kicker {
+        margin: 0;
+        font-family: "Playfair Display", "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: var(--gold-bright);
+        text-align: center;
+        overflow-wrap: anywhere;
+      }
+.qri-relno {
+        margin: 0.55rem auto 0;
+        text-align: center;
+      }
+.qri-relno .badge { font-size: 1.02rem; }
+.qri-headline {
+        margin: 1.1rem auto 0;
+        max-width: 52rem;
+        font-family: "Cinzel", "Playfair Display", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+        font-size: clamp(1.45rem, 4.2vw, 2.1rem);
+        line-height: 1.3;
+        font-weight: 800;
+        color: #ffffff;
+        text-align: center;
+        overflow-wrap: anywhere;
+      }
+.qri-dateline {
+        margin: 0.8rem auto 0;
+        font-family: "Playfair Display", "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+        font-style: italic;
+        font-size: 1.08rem;
+        color: var(--gold-pale);
+        text-align: center;
+      }
+.qri-release .diamond-rule { margin-top: 1.2rem; }
+.qri-body-text { margin: 1.2rem 0 0; font-size: 1.08rem; max-width: 62rem; }
+.qri-item { margin-top: 1.7rem; }
+.qri-item h3 {
+        margin: 0 0 0.55rem;
+        font-family: "Playfair Display", "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+        font-size: clamp(1.25rem, 3.4vw, 1.6rem);
+        color: var(--gold-bright);
+        overflow-wrap: anywhere;
+      }
+.qri-item p { margin: 0 0 0.8rem; font-size: 1.07rem; max-width: 62rem; }
+.qri-honest {
+        margin: 0 0 1rem;
+        background: rgba(3, 8, 26, 0.75);
+        border: 2px solid var(--gold-deep);
+        border-radius: 10px;
+        padding: 0.95rem 1.05rem;
+        font-size: 1.05rem;
+        max-width: 62rem;
+      }
+.qri-honest p { margin: 0; font-style: italic; color: var(--gold-pale); }
+.qri-honest strong { color: var(--gold-bright); font-style: normal; }
+.qri-doorline {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.6rem 0.9rem;
+        margin: 0;
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+.qri-doorline .qri-door-url { overflow-wrap: anywhere; word-break: break-all; color: var(--muted); font-weight: 400; font-size: 0.98rem; }
+.qri-promise { margin-top: 2rem; border-top: 2px solid var(--gold-deep); padding-top: 1.4rem; }
+.qri-promise h3 {
+        margin: 0 0 0.6rem;
+        font-family: "Cinzel", "Playfair Display", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+        font-size: clamp(1.2rem, 3.2vw, 1.5rem);
+        letter-spacing: 0.04em;
+        color: var(--gold-bright);
+        overflow-wrap: anywhere;
+      }
+.qri-promise p { margin: 0; font-size: 1.08rem; max-width: 62rem; }
+.qri-sign {
+        margin: 1.6rem 0 0;
+        font-family: "Playfair Display", "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+        font-size: 1.08rem;
+        font-weight: 700;
+        color: var(--gold-bright);
+        text-align: right;
+        overflow-wrap: anywhere;
+      }
+    </style>
   </head>
   <body class="lang-en">
     <header class="masthead">
@@ -3292,6 +3406,15 @@
           <button class="search-clear jewel-btn jb-red" id="search-clear" type="button" hidden aria-label="Clear search / 検索を消す">✕</button>
         </div>
         <p class="search-noresult" id="search-noresult" hidden><span class="en">No lessons match — try another word.</span><span class="jp">見つかりませんでした — 別の言葉で試してください。</span></p>
+      </section>
+
+      <section class="vault-door" aria-labelledby="qri-door-title">
+        <a class="vault-door-link" id="qri-door" href="#qri-desk">
+          <span class="vault-door-badge"><span class="en">THE INSTITUTE · NEW ROOM</span><span class="jp">研究所 · 新しい部屋</span></span>
+          <span class="vault-door-title" id="qri-door-title"><span class="en">📰 QUENNE RESEARCH INSTITUTE — News Release Desk</span><span class="jp">📰 QUENNE研究所 ― ニュースリリース・デスク</span></span>
+          <span class="vault-door-desc"><span class="en">The Institute is this University's laboratory. Its first built room is the News Release Desk — where the Institute's releases stand in full, honestly labelled, with proof. Release No. 001 is seated there now.</span><span class="jp">研究所は、この大学の実験室です。その最初の部屋として建てられたのがニュースリリース・デスクです ― 研究所のリリースが、正直なラベルと証明とともに、全文ここに置かれます。リリース第001号が、すでにそこに置かれています。</span></span>
+          <span class="vault-door-open"><span class="en">Enter the News Release Desk ↓</span><span class="jp">ニュースリリース・デスクへ入る ↓</span></span>
+        </a>
       </section>
 
       <section class="vault-door" aria-labelledby="music-hall-title">
@@ -7485,6 +7608,64 @@
           <span class="vault-door-desc"><span class="en">The guardian's own map — gold pins for home, work and safety, directions for driving, walking and cycling, and streets that stay saved offline.</span><span class="jp">守護者自身の地図 — 自宅、職場、安全のための金のピン、車・徒歩・自転車の道案内、そしてオフラインでも残る保存された街並み。</span></span>
           <span class="vault-door-open"><span class="en">Open SG MAP →</span><span class="jp">SG MAPを開く →</span></span>
         </a>
+      </section>
+
+      <section class="qri-desk is-closed" id="qri-desk" aria-labelledby="qri-desk-title">
+        <h2 id="qri-desk-title">
+          <button type="button" class="section-toggle" data-static-toggle aria-expanded="false" aria-controls="qri-desk-body">
+            <span class="toggle-label"><span class="en">🏛️ QUENNE RESEARCH INSTITUTE — News Release Desk</span><span class="jp">🏛️ QUENNE研究所 ― ニュースリリース・デスク</span></span>
+            <span class="toggle-icon" aria-hidden="true">▸</span>
+          </button>
+        </h2>
+        <div class="section-body" id="qri-desk-body" hidden>
+          <p class="qri-lede">
+            <span class="en">The QUENNE Research Institute is this University's laboratory. This desk is its first built room: every Institute release is seated here in full, honestly labelled, with its public doors.</span>
+            <span class="jp">QUENNE研究所は、この大学の実験室です。このデスクは、研究所の最初の部屋として建てられました。研究所のすべてのリリースは、正直なラベルと公開の扉とともに、全文がここに置かれます。</span>
+          </p>
+
+          <article class="qri-release" aria-labelledby="qri-release-title">
+            <p class="qri-kicker"><span class="en">QUENNE RESEARCH INSTITUTE — NEWS RELEASE DESK</span><span class="jp">QUENNE研究所 ― ニュースリリース・デスク</span></p>
+            <p class="qri-relno"><span class="badge"><span class="en">Release No. 001</span><span class="jp">リリース第001号</span></span></p>
+            <h3 class="qri-headline" id="qri-release-title"><span class="en">CHRISTMAS RESEARCH BIRTHS: TWO SEEDS PLANTED, HONESTLY LABELLED</span><span class="jp">クリスマスの研究の誕生：二つの種が、正直なラベルとともに植えられました</span></h3>
+            <p class="qri-dateline"><span class="en">Asaka City, Saitama — December 25, 2026</span><span class="jp">埼玉県朝霞市 ― 2026年12月25日</span></p>
+            <div class="diamond-rule" aria-hidden="true"><span class="rule-line"></span><span class="rule-diamond"></span><span class="rule-line"></span></div>
+
+            <p class="qri-body-text"><span class="en">The QUENNE Research Institute opens its News Release Desk with two research births of the Christmas season.</span><span class="jp">QUENNE研究所は、クリスマスの季節の二つの研究の誕生とともに、ニュースリリース・デスクを開設します。</span></p>
+
+            <div class="qri-item">
+              <h3><span class="en">1. q-quadracore — now public</span><span class="jp">1. q-quadracore ― 公開されました</span></h3>
+              <p><span class="en">A Debian-based live Linux research system, built to carry modular tools and simulators for quantum, photonic and neuromorphic computing.</span><span class="jp">DebianベースのライブLinux研究システム。量子・フォトニック・ニューロモルフィック・コンピューティングのためのモジュール式ツールとシミュレータを搭載するために作られました。</span></p>
+              <div class="qri-honest">
+                <p><span class="en"><strong>Honest label:</strong> this is a young seed and scaffold. It does not make an ordinary computer perform quantum or photonic computation. Those cores are simulators, unless real compatible hardware is connected. One hand-started ISO build has succeeded. Boot proof is still to come, step by step.</span><span class="jp"><strong>正直なラベル：</strong>これは若い種であり、足場です。普通のコンピュータに量子計算やフォトニック計算をさせるものではありません。それらのコアはシミュレータです ― 実際に対応するハードウェアが接続された場合を除きます。手動で始めたISOビルドが一度成功しました。起動の証明は、これから一歩ずつ進めます。</span></p>
+              </div>
+              <p class="qri-doorline">
+                <span class="en">Public door:</span><span class="jp">公開の扉：</span>
+                <a class="enter" href="https://github.com/nickjaimes/q-quadracore" target="_blank" rel="noopener"><span class="en">Open q-quadracore on GitHub →</span><span class="jp">GitHubでq-quadracoreを開く →</span></a>
+                <span class="qri-door-url">https://github.com/nickjaimes/q-quadracore</span>
+              </p>
+            </div>
+
+            <div class="qri-item">
+              <h3><span class="en">2. QUENNE NEXUS OS — GEN I prototype</span><span class="jp">2. QUENNE NEXUS OS ― GEN I プロトタイプ</span></h3>
+              <p><span class="en">A Linux user-space console prototype of twelve modules — among them a local-AI mind, shield, heal, memory and mesh.</span><span class="jp">12のモジュールからなるLinuxユーザースペース・コンソールのプロトタイプ ― その中には、ローカルAIの心、シールド、ヒール、メモリー、メッシュが含まれます。</span></p>
+              <div class="qri-honest">
+                <p><span class="en"><strong>Honest label:</strong> GEN I is a research prototype. It is not a bootable operating system yet. Its local Ollama chat is built; its live-model test is still to come.</span><span class="jp"><strong>正直なラベル：</strong>GEN Iは研究プロトタイプです。まだ起動できるオペレーティングシステムではありません。ローカルのOllamaチャットは構築済みです。実モデルでのテストはこれからです。</span></p>
+              </div>
+              <p class="qri-doorline">
+                <span class="en">Public door:</span><span class="jp">公開の扉：</span>
+                <a class="enter" href="https://github.com/nickjaimes/QUENNE-NEXUS-OS-" target="_blank" rel="noopener"><span class="en">Open QUENNE NEXUS OS on GitHub →</span><span class="jp">GitHubでQUENNE NEXUS OSを開く →</span></a>
+                <span class="qri-door-url">https://github.com/nickjaimes/QUENNE-NEXUS-OS-</span>
+              </p>
+            </div>
+
+            <div class="qri-promise">
+              <h3><span class="en">THE INSTITUTE'S PROMISE</span><span class="jp">研究所の約束</span></h3>
+              <p><span class="en">Built means a build record. Boots means a boot test. Released means the public link itself. Where the world leaves only a paper, we work to build the working thing — one at a time, honestly labelled, with proof.</span><span class="jp">「作られた」とは、ビルドの記録があること。「起動する」とは、起動テストがあること。「公開された」とは、公開リンクそのものがあること。世界が紙だけを残すところで、私たちは動くものを、一つずつ、正直なラベルと証明とともに作るために働きます。</span></p>
+            </div>
+
+            <p class="qri-sign"><span class="en">— QUENNE Initiative · Founder: Nicolas E. Santiago</span><span class="jp">― QUENNEイニシアチブ · 創設者：ニコラス・E・サンティアゴ</span></p>
+          </article>
+        </div>
       </section>
 
       <div id="faculties"></div>
