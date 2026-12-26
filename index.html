@@ -233,16 +233,10 @@
         padding: 0.6rem 0.75rem;
         box-shadow: var(--shadow);
       }
-      /* Wide screens only: there the buttons fit in two short rows, so the
-         bar may stay pinned while scrolling without covering the lessons. */
-      @media (min-width: 64rem) {
-        nav.faculty-nav {
-          position: -webkit-sticky;
-          position: sticky;
-          top: 0;
-        }
-        main { scroll-margin-top: 10rem; }
-      }
+      /* Dec 26, 2026: the wide-screen pin was removed at the Founder's
+         report — on the computer the glued bar covered the lessons and the
+         page would not scroll free. The bar now scrolls away on every
+         screen, the same fix as the University's main copy. */
       .nav-inner {
         max-width: 96rem;
         margin: 0 auto;
